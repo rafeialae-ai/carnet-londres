@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f4ecdb">
+<title>Carnet · Londres 29 déc. → 2 janv.</title>
+<script>
+/* ==== DONNÉES DU CARNET : une correction = une ligne ici ==== */
+const CARNET = {
+  "jours": [
+    {"id": "d29", "date": "2026-12-29", "onglet": "Mar 29", "titre": "Mardi 29 décembre", "sous": "Westminster", "intro": ["Selon l'heure d'arrivée.", "Métro : Victoria → Westminster (2 stations, District ou Circle line)."], "etapes": [{"n": 1, "h": "", "t": "Abbaye de Westminster", "d": "Vue de l'extérieur.", "q": "Westminster Abbey, London", "ll": [51.499399, -0.127391], "liens": [], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": null}, {"n": 2, "h": "", "t": "Big Ben", "d": "La tour de l'horloge, au bout du Parlement.", "q": "Big Ben, London", "ll": [51.500704, -0.124572], "liens": [], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": null}, {"n": 3, "h": "", "t": "Westminster Bridge", "d": "Traverser la Tamise vers la rive sud.", "q": "Westminster Bridge, London", "ll": [51.500826, -0.12099], "liens": [], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": null}, {"n": 4, "h": "", "t": "South Bank et London Eye", "d": "Promenade au bord de l'eau. En option : le Southbank Winter Market (Queen's Walk, sous Hungerford Bridge ; 11:00–22:00, fermé le 25 et le 31).", "q": "London Eye, London", "ll": [51.502827, -0.117412], "liens": [["Winter Market", "https://southbank.london/whats-on/winter-market"], ["London Eye", "https://www.londoneye.com/"]], "tel": null, "opt": false, "conf": null, "nxt": "taxi ou métro vers Westminster Cathedral", "res": null}, {"n": 5, "h": "", "t": "Luminiscence, cathédrale de Westminster", "d": "Spectacle de lumière et de musique, en option avant le dîner. Horaires de séance à voir à la réservation.", "q": "Westminster Cathedral, London", "ll": [51.495827, -0.139418], "liens": [["Billets", "https://feverup.com/m/643072"]], "tel": null, "opt": true, "conf": null, "nxt": "taxi, ~15 min", "res": null}, {"n": 6, "h": "21:00", "t": "Colonel Saab", "d": "193-197 High Holborn. Table de 6, réservée.", "q": "Colonel Saab High Holborn, 193-197 High Holborn, London", "ll": [51.516994, -0.12256], "liens": [["Réservation", "https://www.opentable.co.uk/r/colonel-saab-high-holborn-london"]], "tel": ["Restaurant", "+442080166800"], "opt": false, "conf": null, "nxt": null, "res": null}], "soir": [{"t": "Colonel Saab, 21:00", "d": "6 personnes · réservé sur OpenTable", "etat": "réservé", "n": 6}], "notes": ["Fermetures de rues de nuit autour de Westminster du 27/12 au 04/01 : horaires non trouvés."], "dir": [1, 2, 3, 4, 5, 6]},
+    {"id": "d30", "date": "2026-12-30", "onglet": "Mer 30", "titre": "Mercredi 30 décembre", "sous": "West End", "intro": ["Métro : Pimlico → Oxford Circus (Victoria line), puis Tottenham Court Road."], "etapes": [{"n": 1, "h": "Matin", "t": "British Museum", "d": "Entrée gratuite ; créneau à réserver conseillé. Ouvert 10:00–17:00.", "q": "British Museum, Great Russell Street, London", "ll": [51.519312, -0.126705], "liens": [["Site / billets", "https://www.britishmuseum.org/visit"]], "tel": null, "opt": false, "conf": null, "nxt": "à pied vers Covent Garden", "res": null}, {"n": 2, "h": "Midi", "t": "Déjeuner à Covent Garden", "d": "Option : Honey & Co. Bloomsbury (54 Lamb's Conduit Street), de la liste de Simo.", "q": "Covent Garden Market, London", "ll": [51.511979, -0.122741], "liens": [["Honey & Co. (Maps)", "https://www.google.com/maps/search/?api=1&query=Honey%20%26%20Co.%20Bloomsbury%2C%2054%20Lamb's%20Conduit%20St%2C%20London"]], "tel": null, "opt": false, "conf": null, "nxt": "métro : Covent Garden → Green Park (Piccadilly line, 3 stations)", "res": null}, {"n": 3, "h": "14:30", "t": "Fortnum & Mason", "d": "Piccadilly.", "q": "Fortnum & Mason, 181 Piccadilly, London", "ll": [51.508186, -0.138141], "liens": [["Site", "https://www.fortnumandmason.com/piccadilly"]], "tel": null, "opt": false, "conf": null, "nxt": "taxi, 5 min", "res": null}, {"n": 4, "h": "15:30", "t": "The Connaught", "d": "Mount Street. Départ de la route des lumières, à pied.", "q": "The Connaught, Carlos Place, London", "ll": [51.510182, -0.150215], "liens": [], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": null}, {"n": 5, "h": "", "t": "Berkeley Square", "d": "", "q": "Berkeley Square, London", "ll": [51.509642, -0.145812], "liens": [], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": null}, {"n": 6, "h": "", "t": "New Bond Street", "d": "", "q": "New Bond Street, London", "ll": [51.513941, -0.146182], "liens": [], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": null}, {"n": 7, "h": "", "t": "Oxford Street", "d": "", "q": "Oxford Street, London", "ll": [51.515, -0.1445], "liens": [], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": null}, {"n": 8, "h": "", "t": "Hanover Square", "d": "", "q": "Hanover Square, London", "ll": [51.51396, -0.143801], "liens": [], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": null}, {"n": 9, "h": "", "t": "Regent Street", "d": "", "q": "Regent Street, London", "ll": [51.5142, -0.1405], "liens": [], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": null}, {"n": 10, "h": "", "t": "Liberty London", "d": "Le grand magasin à colombages.", "q": "Liberty London, Regent Street, London", "ll": [51.513757, -0.14027], "liens": [["Site", "https://www.libertylondon.com/"]], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": null}, {"n": 11, "h": "", "t": "Hamleys", "d": "Le magasin de jouets, 188-196 Regent Street.", "q": "Hamleys, 188-196 Regent Street, London", "ll": [51.512891, -0.139948], "liens": [], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": null}, {"n": 12, "h": "", "t": "Kingly Court", "d": "Chocolat chaud chez Chin Chin Labs (adresse à Kingly Court non trouvée sur leur site : à confirmer).", "q": "Kingly Court, Carnaby, London", "ll": [51.512546, -0.138977], "liens": [], "tel": null, "opt": false, "conf": true, "nxt": "à pied", "res": null}, {"n": 13, "h": "", "t": "Carnaby Street", "d": "", "q": "Carnaby Street, London", "ll": [51.51301, -0.138669], "liens": [["Site", "https://www.carnaby.co.uk/"]], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": null}, {"n": 14, "h": "", "t": "Burlington Arcade", "d": "", "q": "Burlington Arcade, London", "ll": [51.509005, -0.1402], "liens": [["Site", "https://www.burlingtonarcade.com/"]], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": null}, {"n": 15, "h": "", "t": "Waterloo Place", "d": "", "q": "Waterloo Place, London", "ll": [51.506752, -0.132283], "liens": [], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": null}, {"n": 16, "h": "", "t": "Trafalgar Square", "d": "", "q": "Trafalgar Square, London", "ll": [51.50845, -0.12845], "liens": [], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": null}, {"n": 17, "h": "", "t": "Marché de Leicester Square", "d": "Stands de Noël autour de la place : à confirmer sur place.", "q": "Leicester Square, London", "ll": [51.510434, -0.130152], "liens": [], "tel": null, "opt": false, "conf": true, "nxt": "à pied", "res": null}, {"n": 18, "h": "", "t": "Repas léger : Kiln", "d": "58 Brewer Street, Soho. Autre choix : Mercato Mayfair (église St Mark's, North Audley Street).", "q": "Kiln, 58 Brewer Street, London", "ll": [51.511351, -0.135997], "liens": [["Kiln", "https://www.kilnsoho.com/"], ["Mercato Mayfair", "https://mercatometropolitano.com/locations/mayfair/"], ["Mercato (Maps)", "https://www.google.com/maps/search/?api=1&query=Mercato%20Mayfair%2C%20North%20Audley%20Street%2C%20London"]], "tel": null, "opt": false, "conf": null, "nxt": "métro : Leicester Square → Holborn (Piccadilly line, 2 stations)", "res": null}, {"n": 19, "h": "Soir", "t": "Scarfes Bar", "d": "Rosewood, 252 High Holborn. Ouvert dès 16:00, jazz le soir. Appeler pour une table de six.", "q": "Scarfes Bar, Rosewood London, 252 High Holborn, London", "ll": [51.517633, -0.11806], "liens": [["Site", "https://www.rosewoodhotels.com/en/london/dining/scarfes-bar"]], "tel": ["Appeler", "+442037478670"], "opt": false, "conf": null, "nxt": null, "res": null}], "soir": [{"t": "Repas léger à Soho", "d": "Kiln ou Mercato Mayfair", "etat": "", "n": null}, {"t": "Scarfes Bar", "d": "table de six à demander par téléphone", "etat": "à appeler", "n": 19}], "notes": [], "dir": [1, 2, 3, 4, 9, 10, 12, 14, 17, 19]},
+    {"id": "d31", "date": "2026-12-31", "onglet": "Jeu 31", "titre": "Jeudi 31 décembre", "sous": "La City", "intro": ["Métro : Victoria → Tower Hill (direct)."], "etapes": [{"n": 1, "h": "10:30", "t": "Tour de Londres", "d": "Ouverture du 31 donnée 9:00–16:30 par une source tierce : à confirmer.", "q": "Tower of London, London", "ll": [51.508217, -0.076188], "liens": [["Billets", "https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/"]], "tel": null, "opt": false, "conf": true, "nxt": "à pied", "res": null}, {"n": 2, "h": "", "t": "Tower Bridge", "d": "", "q": "Tower Bridge, London", "ll": [51.505516, -0.075367], "liens": [["Site", "https://www.towerbridge.org.uk/"]], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": null}, {"n": 3, "h": "", "t": "St Dunstan in the East", "d": "Jardin dans les ruines d'une église.", "q": "St Dunstan in the East Church Garden, London", "ll": [51.50971, -0.08246], "liens": [], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": null}, {"n": 4, "h": "", "t": "Leadenhall Market", "d": "Marché couvert victorien.", "q": "Leadenhall Market, London", "ll": [51.512728, -0.083395], "liens": [["Site", "https://www.leadenhallmarket.co.uk/"]], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": null}, {"n": 5, "h": "", "t": "The Garden at 120", "d": "Jardin sur le toit, gratuit, sans réservation. Hiver : 10:00–18:30 en semaine.", "q": "The Garden at 120, 120 Fenchurch Street, London", "ll": [51.51217, -0.08094], "liens": [["Site", "https://fen-court.com/garden-at-120/"]], "tel": null, "opt": false, "conf": null, "nxt": "taxi, 5 min", "res": null}, {"n": 6, "h": "", "t": "Saint-Paul et Millennium Bridge", "d": "La cathédrale vue de l'extérieur, puis le pont piéton.", "q": "St Paul's Cathedral, London", "ll": [51.513787, -0.098451], "liens": [["Site", "https://www.stpauls.co.uk/"]], "tel": null, "opt": false, "conf": null, "nxt": "à pied par le Millennium Bridge et la rive sud", "res": null}, {"n": 7, "h": "Avant 15:00", "t": "Borough Market", "d": "Déjeuner. Le 31, ouvert 10:00–15:00.", "q": "Borough Market, London", "ll": [51.505582, -0.090198], "liens": [["Horaires", "https://boroughmarket.org.uk/events/christmas-at-borough-market"]], "tel": null, "opt": false, "conf": null, "nxt": "à pied le long de la Tamise", "res": null}, {"n": 8, "h": "16:00", "t": "Winter by the River", "d": "London Bridge City, entre London Bridge et Tower Bridge. Le 31 : 11:00–21:00.", "q": "Winter by the River, London Bridge City, London", "ll": [51.505724, -0.083706], "liens": [["Site", "https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026"]], "tel": null, "opt": false, "conf": null, "nxt": null, "res": null}], "soir": [{"t": "Retour tôt en métro", "d": "London Bridge → Green Park (Jubilee line) → Pimlico (Victoria line). Les rues de Westminster ferment dès 14:00 pour le feu d'artifice.", "etat": "", "n": null}, {"t": "Minuit au calme à Pimlico", "d": "", "etat": "", "n": null}], "notes": [], "dir": [1, 2, 3, 4, 5, 6, 7, 8]},
+    {"id": "d01", "date": "2027-01-01", "onglet": "Ven 1er", "titre": "Vendredi 1er janvier", "sous": "Palais, parade, musées, Hyde Park", "intro": ["Départ de Pimlico : taxi 5 min ou 15 min à pied jusqu'au palais."], "etapes": [{"n": 1, "h": "10:30", "t": "Buckingham Palace", "d": "Vue de l'extérieur.", "q": "Buckingham Palace, London", "ll": [51.500835, -0.143005], "liens": [], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": null}, {"n": 2, "h": "", "t": "St James's Park", "d": "", "q": "St James's Park, London", "ll": [51.50313, -0.133165], "liens": [["Site", "https://www.royalparks.org.uk/visit/parks/st-jamess-park"]], "tel": null, "opt": false, "conf": null, "nxt": "à pied vers Piccadilly", "res": null}, {"n": 3, "h": "13:00", "t": "Parade du Nouvel An", "d": "Départ devant le Ritz, sur Piccadilly. On regarde le début seulement : on repart vers 13:20.", "q": "The Ritz London, 150 Piccadilly, London", "ll": [51.507191, -0.141425], "liens": [["Site", "https://londonparade.com/"]], "tel": null, "opt": false, "conf": null, "nxt": "métro : Green Park → South Kensington (3 stations)", "res": null}, {"n": 4, "h": "13:45", "t": "Science Museum", "d": "Réservé : tout le monde entre à 13:45. Dernière entrée 17:15.", "q": "Science Museum, Exhibition Road, London", "ll": [51.497398, -0.174673], "liens": [["Site", "https://www.sciencemuseum.org.uk/visit"]], "tel": null, "opt": false, "conf": null, "nxt": "à pied, 3 à 5 min", "res": null}, {"n": 5, "h": "15:15", "t": "Natural History Museum", "d": "Le T-Rex. Réservé. Dernière entrée 17:30, fermeture 17:50.", "q": "Natural History Museum, Cromwell Road, London", "ll": [51.496511, -0.176002], "liens": [["Site", "https://www.nhm.ac.uk/visit.html"]], "tel": null, "opt": false, "conf": null, "nxt": "métro : South Kensington → Hyde Park Corner (2 stations)", "res": null}, {"n": 6, "h": "~17:00", "t": "Winter Wonderland", "d": "Hyde Park. Le 1er : ouvert dès 11:00, jusqu'à 22:00. Billet à créneau horaire, pris sur place le jour même par le lien.", "q": "Hyde Park Winter Wonderland, London", "ll": [51.506027, -0.15694], "liens": [["Billets", "https://hydeparkwinterwonderland.com/tickets-guide/"]], "tel": null, "opt": false, "conf": null, "nxt": "sur place", "res": null}, {"n": 7, "h": "18:00", "t": "Patinoire de Winter Wonderland", "d": "Séance de 45 minutes, arriver 20 minutes avant. Pas encore réservée : à réserver en ligne le 31/12 au plus tard pour le prix à l'avance. Ouverte 10:00–21:00. Adulte à l'avance 12,65 £ / 17,05 £ / 19,25 £ selon le tarif du jour, 2 £ de plus sur place, patins compris. Tarif du 01/01 et disponibilité pour six : non vus.", "q": "Hyde Park Winter Wonderland Ice Rink, London", "ll": [51.505234, -0.156328], "liens": [["Patinoire / réserver", "https://hydeparkwinterwonderland.com/attraction/ice-skating/"]], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": "à réserver"}, {"n": 8, "h": "", "t": "The Library Bar, The Lanesborough", "d": "En option, à Hyde Park Corner.", "q": "The Library Bar, The Lanesborough, Hyde Park Corner, London", "ll": [51.502335, -0.152653], "liens": [["Site", "https://www.oetkerhotels.com/hotels/the-lanesborough/restaurants-bars/the-library-bar/"]], "tel": null, "opt": true, "conf": null, "nxt": null, "res": null}], "soir": [{"t": "Winter Wonderland", "d": "6 billets à prendre sur place, le jour même", "etat": "sur place", "n": 6}, {"t": "Patinoire, 18:00", "d": "séance de 45 minutes ; à réserver en ligne le 31/12 au plus tard", "etat": "à réserver", "n": 7}, {"t": "The Library Bar", "d": "option, The Lanesborough", "etat": "", "n": 8}], "notes": [], "dir": [1, 2, 3, 4, 5, 6, 8]},
+    {"id": "d02", "date": "2027-01-02", "onglet": "Sam 2", "titre": "Samedi 2 janvier", "sous": "Départ", "intro": ["À pied depuis Pimlico : un bon café et des boutiques à côté, rien d'autre.", "Le 2 janvier, aucun de ces lieux ne publie d'horaires de fêtes : horaires du samedi ci-dessous, à confirmer pour ce jour-là."], "etapes": [{"n": 1, "h": "", "t": "Café : Peggy Porschen", "d": "116 Ebury Street, Belgravia. Samedi 08:30–18:00.", "q": "Peggy Porschen, 116 Ebury Street, London", "ll": [51.493288, -0.150541], "liens": [["Site", "https://www.peggyporschen.com/"]], "tel": null, "opt": false, "conf": true, "nxt": "à pied", "res": null}, {"n": 2, "h": "", "t": "Café : Chestnut Bakery", "d": "17-21 Elizabeth Street, Belgravia. Samedi 07:00–18:00.", "q": "Chestnut Bakery, 17-21 Elizabeth Street, London", "ll": [51.492883, -0.149429], "liens": [["Site", "https://www.chestnutbakery.com/"]], "tel": null, "opt": false, "conf": true, "nxt": "à pied", "res": null}, {"n": 3, "h": "", "t": "Elizabeth Street", "d": "Petites boutiques de Belgravia.", "q": "Elizabeth Street, Belgravia, London", "ll": [51.493086, -0.149678], "liens": [], "tel": null, "opt": false, "conf": null, "nxt": "à pied", "res": null}, {"n": 4, "h": "", "t": "Pimlico Road et Daylesford", "d": "Daylesford, 44B Pimlico Road : café samedi 08:00–17:00, épicerie 08:00–20:00.", "q": "Daylesford, 44B Pimlico Road, London", "ll": [51.490661, -0.153527], "liens": [["Site", "https://www.daylesford.com/our-locations/pimlico"]], "tel": null, "opt": false, "conf": true, "nxt": "à pied", "res": null}, {"n": 5, "h": "", "t": "Duke of York Square et King's Road", "d": "Boutiques. Le site de la place donne deux horaires du samedi (9:00–20:00 ou 10:00–18:00) : à confirmer.", "q": "Duke of York Square, London", "ll": [51.49126, -0.159049], "liens": [["Site", "https://dukeofyorksquare.com/"]], "tel": null, "opt": false, "conf": true, "nxt": "taxi ou à pied", "res": null}, {"n": 6, "h": "", "t": "Harrods", "d": "En option. 87-135 Brompton Road, Knightsbridge. Samedi 10:00–21:00 selon le site.", "q": "Harrods, 87-135 Brompton Road, London", "ll": [51.49921, -0.162989], "liens": [["Site", "https://www.harrods.com/plan-your-visit"]], "tel": null, "opt": true, "conf": true, "nxt": null, "res": null}], "soir": [], "notes": [], "dir": [1, 2, 3, 4, 5, 6], "repere": [{"lab": "Pimlico Station", "q": "Pimlico Station, London", "ll": [51.489812, -0.1322]}]}
+  ],
+  "fond": {
+    "tamise": [
+      [51.479, -0.18],
+      [51.481, -0.17],
+      [51.4826, -0.16],
+      [51.4838, -0.15],
+      [51.4842, -0.142],
+      [51.4858, -0.133],
+      [51.4877, -0.1272],
+      [51.4915, -0.1243],
+      [51.4944, -0.1236],
+      [51.5008, -0.1218],
+      [51.5063, -0.1201],
+      [51.5084, -0.1166],
+      [51.5097, -0.111],
+      [51.5096, -0.1043],
+      [51.5093, -0.0985],
+      [51.5084, -0.0942],
+      [51.5078, -0.0877],
+      [51.5072, -0.082],
+      [51.5055, -0.0754],
+      [51.504, -0.068],
+      [51.503, -0.06]
+    ],
+    "tamiseLab": [
+      [51.5, -0.118],
+      [51.5068, -0.09],
+      [51.487, -0.135],
+      [51.4825, -0.162]
+    ],
+    "parcs": [
+      {"nom": "Hyde Park", "lab": [51.508, -0.165], "c": [[51.5131, -0.1588], [51.5115, -0.175], [51.5112, -0.188], [51.5025, -0.188], [51.503, -0.175], [51.5025, -0.153]]},
+      {"nom": "Green Park", "lab": [51.5045, -0.1445], "c": [[51.503, -0.1505], [51.5073, -0.1418], [51.5052, -0.1393], [51.5017, -0.1432]]},
+      {"nom": "St James's Park", "lab": [51.5028, -0.135], "c": [[51.504, -0.14], [51.5057, -0.13], [51.503, -0.127], [51.5012, -0.129], [51.501, -0.14]]}
+    ]
+  },
+  "aReserver": [
+    {"t": "Scarfes Bar", "d": "appeler pour une table de six (mer. 30 au soir)", "liens": [["Appeler", "tel:+442037478670"]]},
+    {"t": "Winter Wonderland", "d": "6 billets, pris sur place le ven. 1er", "liens": [["Billets", "https://hydeparkwinterwonderland.com/tickets-guide/"]]},
+    {"t": "Patinoire de Winter Wonderland", "d": "séance du ven. 1er à 18:00, à réserver en ligne le 31/12 au plus tard", "liens": [["Réserver", "https://hydeparkwinterwonderland.com/attraction/ice-skating/"]]},
+    {"t": "Luminiscence", "d": "option, mar. 29 avant le dîner", "liens": [["Billets", "https://feverup.com/m/643072"]]}
+  ],
+  "portefeuille": {
+    "billets": [
+      {"t": "Colonel Saab", "quand": "Mar 29 déc. · 21:00", "d": "dîner, 6 personnes", "etat": "réservé", "cls": "ok", "liens": [["OpenTable", "https://www.opentable.co.uk/r/colonel-saab-high-holborn-london"], ["Appeler le restaurant", "tel:+442080166800"]]},
+      {"t": "Luminiscence", "quand": "Mar 29 déc. · avant le dîner", "d": "option, cathédrale de Westminster ; horaires de séance à voir à la réservation", "etat": "option", "cls": "opt", "liens": [["Billets (Fever)", "https://feverup.com/m/643072"]]},
+      {"t": "Scarfes Bar", "quand": "Mer 30 déc. · soir", "d": "table de six, Rosewood, 252 High Holborn", "etat": "à appeler", "cls": "appel", "liens": [["Appeler +44 20 3747 8670", "tel:+442037478670"], ["Site", "https://www.rosewoodhotels.com/en/london/dining/scarfes-bar"]]},
+      {"t": "Tour de Londres", "quand": "Jeu 31 déc. · 10:30", "d": "6 billets ; ouverture du 31 à confirmer", "etat": "à prendre", "cls": "conf", "liens": [["Billets", "https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/"]]},
+      {"t": "Science Museum", "quand": "Ven 1er janv. · 13:45", "d": "tout le monde entre à 13:45", "etat": "réservé", "cls": "ok", "liens": [["Site", "https://www.sciencemuseum.org.uk/visit"]]},
+      {"t": "Natural History Museum", "quand": "Ven 1er janv. · 15:15", "d": "le T-Rex ; dernière entrée 17:30", "etat": "réservé", "cls": "ok", "liens": [["Site", "https://www.nhm.ac.uk/visit.html"]]},
+      {"t": "Winter Wonderland", "quand": "Ven 1er janv. · vers 17:00", "d": "6 billets à créneau, pris sur place le jour même", "etat": "sur place", "cls": "appel", "liens": [["Billets", "https://hydeparkwinterwonderland.com/tickets-guide/"]]},
+      {"t": "Patinoire de Winter Wonderland", "quand": "Ven 1er janv. · 18:00", "d": "séance de 45 min, arriver 20 min avant ; à réserver en ligne le 31/12 au plus tard pour le prix à l'avance ; tarif du 01/01 et disponibilité pour six non vus", "etat": "à réserver", "cls": "appel", "liens": [["Patinoire / réserver", "https://hydeparkwinterwonderland.com/attraction/ice-skating/"]]}
+    ],
+    "oublier": ["Adaptateur de prise anglaise", "Vêtements chauds", "Pièces d'identité"]
+  },
+  "simo": {
+    "jours": {
+      "d29": [
+        {"nom": "Scarfes Bar", "quartier": "Rosewood London, 252 High Holborn", "u": "https://www.google.com/maps/search/?api=1&query=Scarfes%20Bar%2C%20Rosewood%20London%2C%20252%20High%20Holborn%2C%20London%20WC1V%207EN", "m": 320, "n": 6},
+        {"nom": "Honey & Co. Bloomsbury", "quartier": "54 Lamb's Conduit St", "u": "https://www.google.com/maps/search/?api=1&query=Honey%20%26%20Co.%20Bloomsbury%2C%2054%20Lamb%27s%20Conduit%20St%2C%20London%20WC1N%203LW", "m": 620, "n": 6},
+        {"nom": "Barrafina", "quartier": "26-27 Dean St", "u": "https://www.google.com/maps/search/?api=1&query=Barrafina%2C%2026-27%20Dean%20St%2C%20London%20W1D%203LL", "m": 770, "n": 6},
+        {"nom": "Olle Korean Barbecue", "quartier": "88 Shaftesbury Ave", "u": "https://www.google.com/maps/search/?api=1&query=Olle%20Korean%20Barbecue%2C%2088%20Shaftesbury%20Ave%2C%20London%20W1D%206NH", "m": 830, "n": 6},
+        {"nom": "Carousel London", "quartier": "Londres", "u": "https://www.google.com/maps/search/?api=1&query=Carousel%20London%2C%20London", "m": 880, "n": 6},
+        {"nom": "Bone Daddies Soho", "quartier": "31 Peter St", "u": "https://www.google.com/maps/search/?api=1&query=Bone%20Daddies%20Soho%2C%2031%20Peter%20St%2C%20London%20W1F%200AR", "m": 910, "n": 6}
+      ],
+      "d30": [
+        {"nom": "Kricket Soho", "quartier": "Londres", "u": "https://www.google.com/maps/search/?api=1&query=Kricket%20Soho%2C%20London", "m": 80, "n": 18},
+        {"nom": "Yeni", "quartier": "55 Beak St, Carnaby", "u": "https://www.google.com/maps/search/?api=1&query=Yeni%2C%2055%20Beak%20St%2C%20Carnaby%2C%20London%20W1F%209SH", "m": 110, "n": 13},
+        {"nom": "Bacchanalia", "quartier": "1-3 Mount St", "u": "https://www.google.com/maps/search/?api=1&query=Bacchanalia%2C%201-3%20Mount%20St%2C%20London%20W1K%203NB", "m": 170, "n": 5},
+        {"nom": "Olle Korean Barbecue", "quartier": "88 Shaftesbury Ave", "u": "https://www.google.com/maps/search/?api=1&query=Olle%20Korean%20Barbecue%2C%2088%20Shaftesbury%20Ave%2C%20London%20W1D%206NH", "m": 200, "n": 17},
+        {"nom": "Bone Daddies Soho", "quartier": "31 Peter St", "u": "https://www.google.com/maps/search/?api=1&query=Bone%20Daddies%20Soho%2C%2031%20Peter%20St%2C%20London%20W1F%200AR", "m": 220, "n": 18},
+        {"nom": "Carmel Fitzrovia", "quartier": "7, 8 Market Pl", "u": "https://www.google.com/maps/search/?api=1&query=Carmel%20Fitzrovia%2C%207%2C%208%20Market%20Pl%2C%20London%20W1W%208AG", "m": 250, "n": 9},
+        {"nom": "Colonel Saab High Holborn", "quartier": "193-197 High Holborn", "u": "https://www.google.com/maps/search/?api=1&query=Colonel%20Saab%20High%20Holborn%2C%20193-197%20High%20Holborn%2C%20London%20WC1V%207BD", "m": 320, "n": 19},
+        {"nom": "Maru London", "quartier": "Londres", "u": "https://www.google.com/maps/search/?api=1&query=Maru%20London%2C%20London", "m": 330, "n": 5},
+        {"nom": "El Bar de Cavita", "quartier": "60 Wigmore St", "u": "https://www.google.com/maps/search/?api=1&query=El%20Bar%20de%20Cavita%2C%2060%20Wigmore%20St%2C%20London%20W1U%202RZ", "m": 360, "n": 6},
+        {"nom": "Barrafina", "quartier": "26-27 Dean St", "u": "https://www.google.com/maps/search/?api=1&query=Barrafina%2C%2026-27%20Dean%20St%2C%20London%20W1D%203LL", "m": 380, "n": 18},
+        {"nom": "Foley's", "quartier": "23 Foley St", "u": "https://www.google.com/maps/search/?api=1&query=Foley%27s%2C%2023%20Foley%20St%2C%20London%20W1W%206DU", "m": 560, "n": 7},
+        {"nom": "Carousel London", "quartier": "Londres", "u": "https://www.google.com/maps/search/?api=1&query=Carousel%20London%2C%20London", "m": 590, "n": 1}
+      ],
+      "d31": [
+        {"nom": "Electric Shuffle London Bridge", "quartier": "10 Bermondsey St", "u": "https://www.google.com/maps/search/?api=1&query=Electric%20Shuffle%20London%20Bridge%2C%2010%20Bermondsey%20St%2C%20London%20SE1%202ER", "m": 190, "n": 8},
+        {"nom": "The Libertine Restaurant & Bar", "quartier": "1 Royal Exchange", "u": "https://www.google.com/maps/search/?api=1&query=The%20Libertine%20Restaurant%20%26%20Bar%2C%201%20Royal%20Exchange%2C%20London%20EC3V%203LL", "m": 290, "n": 4},
+        {"nom": "Where The Pancakes Are - Flat Iron Square", "quartier": "Arch 35a, 85a Southwark Bridge Rd", "u": "https://www.google.com/maps/search/?api=1&query=Where%20The%20Pancakes%20Are%20-%20Flat%20Iron%20Square%2C%20Arch%2035a%2C%2085a%20Southwark%20Bridge%20Rd%2C%20London%20SE1%200NQ", "m": 390, "n": 7},
+        {"nom": "Fazenda UK", "quartier": "9 Harrow Pl", "u": "https://www.google.com/maps/search/?api=1&query=Fazenda%20UK%2C%209%20Harrow%20Pl%2C%20London%20E1%207DB", "m": 510, "n": 5},
+        {"nom": "Trade", "quartier": "47 Commercial St", "u": "https://www.google.com/maps/search/?api=1&query=Trade%2C%2047%20Commercial%20St%2C%20London%20E1%206BD", "m": 770, "n": 5},
+        {"nom": "Flour & Grape", "quartier": "214 Bermondsey St", "u": "https://www.google.com/maps/search/?api=1&query=Flour%20%26%20Grape%2C%20214%20Bermondsey%20St%2C%20London%20SE1%203TQ", "m": 860, "n": 8},
+        {"nom": "Jugged Hare", "quartier": "49 Chiswell St", "u": "https://www.google.com/maps/search/?api=1&query=Jugged%20Hare%2C%2049%20Chiswell%20St%2C%20London%20EC1Y%204SB", "m": 910, "n": 6}
+      ],
+      "d01": [
+        {"nom": "Maru London", "quartier": "Londres", "u": "https://www.google.com/maps/search/?api=1&query=Maru%20London%2C%20London", "m": 340, "n": 3},
+        {"nom": "Bacchanalia", "quartier": "1-3 Mount St", "u": "https://www.google.com/maps/search/?api=1&query=Bacchanalia%2C%201-3%20Mount%20St%2C%20London%20W1K%203NB", "m": 580, "n": 3},
+        {"nom": "Kricket Soho", "quartier": "Londres", "u": "https://www.google.com/maps/search/?api=1&query=Kricket%20Soho%2C%20London", "m": 590, "n": 3},
+        {"nom": "Kiln", "quartier": "58 Brewer St, Soho", "u": "https://www.google.com/maps/search/?api=1&query=Kiln%2C%2058%20Brewer%20St%2C%20Soho%2C%20London%20W1F%209TL%2C%20UK", "m": 600, "n": 3},
+        {"nom": "Yeni", "quartier": "55 Beak St, Carnaby", "u": "https://www.google.com/maps/search/?api=1&query=Yeni%2C%2055%20Beak%20St%2C%20Carnaby%2C%20London%20W1F%209SH", "m": 680, "n": 3},
+        {"nom": "Bone Daddies Soho", "quartier": "31 Peter St", "u": "https://www.google.com/maps/search/?api=1&query=Bone%20Daddies%20Soho%2C%2031%20Peter%20St%2C%20London%20W1F%200AR", "m": 820, "n": 3},
+        {"nom": "Mercato Mayfair", "quartier": "St. Mark's Church, N Audley St", "u": "https://www.google.com/maps/search/?api=1&query=Mercato%20Mayfair%2C%20St.%20Mark%27s%20Church%2C%20N%20Audley%20St%2C%20London%20W1K%206ZA", "m": 840, "n": 6},
+        {"nom": "Olle Korean Barbecue", "quartier": "88 Shaftesbury Ave", "u": "https://www.google.com/maps/search/?api=1&query=Olle%20Korean%20Barbecue%2C%2088%20Shaftesbury%20Ave%2C%20London%20W1D%206NH", "m": 870, "n": 3},
+        {"nom": "Barrafina", "quartier": "26-27 Dean St", "u": "https://www.google.com/maps/search/?api=1&query=Barrafina%2C%2026-27%20Dean%20St%2C%20London%20W1D%203LL", "m": 980, "n": 3}
+      ],
+      "d02": []
+    },
+    "ailleurs": [
+      {"nom": "Angelina", "quartier": "56 Dalston Ln", "u": "https://www.google.com/maps/search/?api=1&query=Angelina%2C%2056%20Dalston%20Ln%2C%20London%20E8%203AH"},
+      {"nom": "Avora London: A New-World Cocktail Experience", "quartier": "5C, 127 Hackney Rd", "u": "https://www.google.com/maps/search/?api=1&query=Avora%20London%3A%20A%20New-World%20Cocktail%20Experience%2C%205C%2C%20127%20Hackney%20Rd%2C%20London%20E2%208GY"},
+      {"nom": "BAO Noodle Shop", "quartier": "1 Redchurch St", "u": "https://www.google.com/maps/search/?api=1&query=BAO%20Noodle%20Shop%2C%201%20Redchurch%20St%2C%20London%20E1%206JJ"},
+      {"nom": "Birdcage", "quartier": "80 Columbia Rd", "u": "https://www.google.com/maps/search/?api=1&query=Birdcage%2C%2080%20Columbia%20Rd%2C%20London%20E2%207QB"},
+      {"nom": "Broadway Market", "quartier": "Londres", "u": "https://www.google.com/maps/search/?api=1&query=Broadway%20Market%2C%20London%2C%20UK"},
+      {"nom": "Camden Psge", "quartier": "Londres", "u": "https://www.google.com/maps/search/?api=1&query=Camden%20Psge%2C%20London%2C%20UK"},
+      {"nom": "Campania", "quartier": "23 Ezra St", "u": "https://www.google.com/maps/search/?api=1&query=Campania%2C%2023%20Ezra%20St%2C%20London%20E2%207RH"},
+      {"nom": "Cecconi's Shoreditch", "quartier": "58-60 Redchurch St", "u": "https://www.google.com/maps/search/?api=1&query=Cecconi%27s%20Shoreditch%2C%2058-60%20Redchurch%20St%2C%20London%20E2%207DP"},
+      {"nom": "Delamina EAST", "quartier": "151 Commercial St", "u": "https://www.google.com/maps/search/?api=1&query=Delamina%20EAST%2C%20151%20Commercial%20St%2C%20London%20E1%206BJ"},
+      {"nom": "Elsewhere Coffee Roastery and Brew Bar", "quartier": "Titan Business Estate, 3", "u": "https://www.google.com/maps/search/?api=1&query=Elsewhere%20Coffee%20Roastery%20and%20Brew%20Bar%2C%20Titan%20Business%20Estate%2C%203%2C%20London%20SE8%205QA"},
+      {"nom": "Flight Club Shoreditch", "quartier": "2A Worship St", "u": "https://www.google.com/maps/search/?api=1&query=Flight%20Club%20Shoreditch%2C%202A%20Worship%20St%2C%20London%20EC2A%202AH"},
+      {"nom": "Gold", "quartier": "95-97 Portobello Rd", "u": "https://www.google.com/maps/search/?api=1&query=Gold%2C%2095-97%20Portobello%20Rd%2C%20London%20W11%202QB"},
+      {"nom": "Hawksmoor Spitalfields", "quartier": "157A Commercial St", "u": "https://www.google.com/maps/search/?api=1&query=Hawksmoor%20Spitalfields%2C%20157A%20Commercial%20St%2C%20London%20E1%206BJ"},
+      {"nom": "Juno Omakase", "quartier": "Londres", "u": "https://www.google.com/maps/search/?api=1&query=Juno%20Omakase%2C%20London"},
+      {"nom": "Kurisu Omakase", "quartier": "58D Atlantic Rd", "u": "https://www.google.com/maps/search/?api=1&query=Kurisu%20Omakase%2C%2058D%20Atlantic%20Rd%2C%20London%20SW9%208PY"},
+      {"nom": "Nightjar Shoreditch", "quartier": "129 City Rd", "u": "https://www.google.com/maps/search/?api=1&query=Nightjar%20Shoreditch%2C%20129%20City%20Rd%2C%20London%20EC1V%201JB"},
+      {"nom": "Okko", "quartier": "49 Broadway Market", "u": "https://www.google.com/maps/search/?api=1&query=Okko%2C%2049%20Broadway%20Market%2C%20London%20E8%204PH"},
+      {"nom": "Pizza East - Shoreditch", "quartier": "56 Shoreditch High St", "u": "https://www.google.com/maps/search/?api=1&query=Pizza%20East%20-%20Shoreditch%2C%2056%20Shoreditch%20High%20St%2C%20London%20E1%206JJ"},
+      {"nom": "Pophams", "quartier": "19 Prebend St", "u": "https://www.google.com/maps/search/?api=1&query=Pophams%2C%2019%20Prebend%20St%2C%20London%20N1%208PF"},
+      {"nom": "SMOKESTAK", "quartier": "35 Sclater St", "u": "https://www.google.com/maps/search/?api=1&query=SMOKESTAK%2C%2035%20Sclater%20St%2C%20London%20E1%206LB"},
+      {"nom": "Tayēr + Elementary", "quartier": "152 Old St", "u": "https://www.google.com/maps/search/?api=1&query=Tay%C4%93r%20%2B%20Elementary%2C%20152%20Old%20St%2C%20London%20EC1V%209BW"},
+      {"nom": "Tbilisi Restaurant", "quartier": "Londres", "u": "https://www.google.com/maps/search/?api=1&query=Tbilisi%20Restaurant%2C%20London"},
+      {"nom": "The Holly Bush, Hampstead", "quartier": "22 Holly Mount", "u": "https://www.google.com/maps/search/?api=1&query=The%20Holly%20Bush%2C%20Hampstead%2C%2022%20Holly%20Mount%2C%20London%20NW3%206SG"},
+      {"nom": "The Mayflower Pub", "quartier": "117 Rotherhithe St", "u": "https://www.google.com/maps/search/?api=1&query=The%20Mayflower%20Pub%2C%20117%20Rotherhithe%20St%2C%20London%20SE16%204NF"},
+      {"nom": "Tokoton ramen", "quartier": "25 Bartholomew St", "u": "https://www.google.com/maps/search/?api=1&query=Tokoton%20ramen%2C%2025%20Bartholomew%20St%2C%20London%20SE1%204AL"},
+      {"nom": "Trafalgar Tavern", "quartier": "Park Row", "u": "https://www.google.com/maps/search/?api=1&query=Trafalgar%20Tavern%2C%20Park%20Row%2C%20London%20SE10%209NW"},
+      {"nom": "Zephyr Notting Hill", "quartier": "100 Portobello Rd", "u": "https://www.google.com/maps/search/?api=1&query=Zephyr%20Notting%20Hill%2C%20100%20Portobello%20Rd%2C%20London%20W11%202QD"}
+    ]
+  }
+};
+</script>
+<style>
+:root{--papier:#f4ecdb;--papier2:#fbf6ea;--encre:#2b2622;--doux:#6f655b;--rouge:#c8322b;--vert:#cfdcb8;--eau:#a9c8dc;--ligne:#d9ccb2}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--papier);color:var(--encre);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+body{background-image:repeating-linear-gradient(0deg,transparent 0 27px,rgba(150,120,80,.07) 27px 28px)}
+.main{max-width:560px;margin:0 auto;padding:0 14px 40px}
+.main{padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right))}
+.manus{font-family:"Bradley Hand","Segoe Print","Noteworthy","Chalkboard SE","Comic Sans MS","Comic Neue",cursive;font-weight:700}
+header{padding:18px 2px 6px}
+header h1{margin:0;font-size:30px;line-height:1.1;letter-spacing:.3px}
+header p{margin:4px 0 0;color:var(--doux);font-size:14px}
+.tabs{position:sticky;top:0;z-index:5;background:var(--papier);display:grid;grid-template-columns:repeat(5,1fr) 1.55fr;gap:4px;padding:8px 0;border-bottom:2px dashed var(--ligne)}
+.tabs button{appearance:none;border:1.5px solid var(--encre);background:var(--papier2);color:var(--encre);border-radius:10px;min-height:44px;padding:2px 0;font-size:13px;line-height:1.1;font-weight:600;cursor:pointer}
+.tabs button span{display:block;font-size:11px;font-weight:500;color:var(--doux)}
+.tabs button[aria-selected=true]{background:var(--rouge);border-color:var(--rouge);color:#fff}
+.tabs button[aria-selected=true] span{color:#ffe9e5}
+.box{background:var(--papier2);border:1.5px solid var(--ligne);border-radius:14px;padding:12px 14px;margin:14px 0}
+.box h2,.box h3{margin:0 0 8px;font-size:21px}
+details.box summary{cursor:pointer;font-size:19px;min-height:30px;list-style:none}
+details.box summary::-webkit-details-marker{display:none}
+details.box summary::after{content:" ▾";color:var(--doux);font-size:14px}
+.areserver li{margin:6px 0}
+ul.plain{list-style:none;margin:0;padding:0}
+.jour h2{margin:16px 0 0;font-size:28px;line-height:1.1}
+.jour .sous{margin:2px 0 8px;color:var(--doux);font-size:15px}
+.intro p{margin:4px 0;font-size:15px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:6px 12px;border-radius:20px;border:1.5px solid var(--encre);background:#fff;color:var(--encre);text-decoration:none;font-size:14px;font-weight:600;line-height:1.15}
+a.btn.plein{background:var(--encre);color:#fff}
+a.btn.rouge{background:var(--rouge);border-color:var(--rouge);color:#fff}
+.etapes{list-style:none;margin:6px 0 0;padding:0}
+.etape{display:grid;grid-template-columns:44px 1fr;gap:10px;padding:10px 0 4px}
+.pastille{width:40px;height:40px;border-radius:50%;background:var(--rouge);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;box-shadow:0 1px 0 rgba(0,0,0,.25)}
+.etape.opt .pastille{background:#fff;color:var(--rouge);border:2.5px dashed var(--rouge)}
+.etape .heure{font-weight:700;color:var(--rouge);font-size:14px;margin-right:4px}
+.etape .titre{font-weight:700;font-size:17px}
+.etape .desc{margin:2px 0 0;font-size:14.5px;color:#3e3731}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;border-radius:8px;padding:1px 7px;margin-left:4px;vertical-align:2px;white-space:nowrap}
+.tag.conf{background:#fde7b0;color:#6b4a00}
+.tag.opt{background:#e6e0d4;color:#4a4238}
+.tag.ok{background:#d6ecd0;color:#1d5a1a}
+.tag.appel{background:#fbd5d1;color:#8a1d16}
+.etape .liens{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
+.etape .liens a.btn{min-height:36px;font-size:13px;padding:4px 11px}
+.trajet{margin:0 0 0 20px;padding:4px 0 4px 32px;border-left:2px dotted var(--rouge);font-size:13.5px;color:var(--doux)}
+.carte{margin:16px 0 6px;background:var(--papier2);border:1.5px solid var(--ligne);border-radius:14px;overflow:hidden}
+.carte svg{display:block;width:100%;height:auto;touch-action:manipulation}
+.carte p{margin:0;padding:6px 12px 9px;font-size:12.5px;color:var(--doux)}
+.soir li{margin:8px 0}
+.soir .t{font-weight:700}
+.notes p{margin:4px 0;font-size:14px}
+.simo li{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--ligne)}
+.simo li:last-child{border-bottom:0}
+.simo a{color:var(--encre);font-weight:600;text-decoration:underline;text-decoration-color:var(--rouge);text-underline-offset:3px}
+.simo small{display:block;color:var(--doux);font-weight:400;font-size:12.5px}
+.simo .dist{flex:none;font-size:12.5px;color:var(--doux);text-align:right}
+.simo .mini{display:inline-flex;width:22px;height:22px;border-radius:50%;background:var(--rouge);color:#fff;font-size:11.5px;font-weight:800;align-items:center;justify-content:center}
+.wallet li{padding:10px 0;border-bottom:1px dashed var(--ligne)}
+.wallet li:last-child{border-bottom:0}
+.wallet .t{font-weight:700;font-size:16px}
+.wallet .m{font-size:13.5px;color:var(--doux);margin:2px 0 6px}
+.wallet .liens{display:flex;flex-wrap:wrap;gap:6px}
+.conv label{display:block;font-size:13.5px;color:var(--doux);margin:8px 0 3px}
+.conv input{width:100%;font-size:18px;min-height:44px;padding:6px 10px;border:1.5px solid var(--encre);border-radius:10px;background:#fff}
+.conv .res{font-size:22px;font-weight:800;margin:10px 0 4px}
+.conv table{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+.conv td{padding:4px 2px;border-bottom:1px dashed var(--ligne)}
+.conv td:last-child{text-align:right;font-weight:600}
+footer{margin-top:24px;color:var(--doux);font-size:12px;text-align:center}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="main">
+<header>
+  <h1 class="manus">Londres · 29 déc. → 2 janv.</h1>
+  <p>Carnet de voyage · six personnes · logement à Pimlico</p>
+</header>
+
+<nav class="tabs" role="tablist" id="tabs"></nav>
+
+<details class="box areserver" id="areserver" open>
+  <summary class="manus">À réserver</summary>
+  <ul class="plain" id="areserver-liste"></ul>
+</details>
+
+<main id="contenu"></main>
+
+<section class="box simo" id="ailleurs">
+  <h3 class="manus">Ailleurs dans Londres</h3>
+  <p style="margin:0 0 6px;font-size:13.5px;color:var(--doux)">Recommandé par Simo, loin des parcours du carnet.</p>
+  <ul class="plain" id="ailleurs-liste"></ul>
+</section>
+
+<footer>Carnet privé · heures indicatives sauf réservations · « à confirmer » = non vérifié</footer>
+</div>
+
+<script>
+(function(){
+const C = CARNET;
+const $ = (s,el=document)=>el.querySelector(s);
+const esc = s => String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const maps = q => 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+const ext = (href,label,cls) => `<a class="btn ${cls||''}" href="${esc(href)}" target="_blank" rel="noopener">${esc(label)}</a>`;
+const telBtn = t => `<a class="btn rouge" href="tel:${esc(t[1])}">${esc(t[0])} · ${esc(fmtTel(t[1]))}</a>`;
+function fmtTel(n){ if(n.startsWith('+4420')) return '+44 20 '+n.slice(5,9)+' '+n.slice(9); return n; }
+const RENTRER = 'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent('Pimlico Station, London');
+
+/* ---------- onglets ---------- */
+const onglets = C.jours.map(j=>({id:j.id,lab:j.onglet}));
+onglets.push({id:'portefeuille',lab:'Portefeuille billets'});
+const tabs = $('#tabs');
+tabs.innerHTML = onglets.map(o=>{
+  const p=o.lab.split(' ');
+  return `<button role="tab" data-id="${o.id}" aria-selected="false">${esc(p[0])}<span>${esc(p.slice(1).join(' '))}</span></button>`;
+}).join('');
+tabs.addEventListener('click',e=>{const b=e.target.closest('button'); if(b) montrer(b.dataset.id,true);});
+
+/* ---------- à réserver ---------- */
+$('#areserver-liste').innerHTML = C.aReserver.map(a=>`<li><b>${esc(a.t)}</b> — ${esc(a.d)}<div class="actions" style="margin:5px 0 0">${(a.liens||[]).map(l=>l[1].startsWith('tel:')?`<a class="btn rouge" href="${esc(l[1])}">${esc(l[0])}</a>`:ext(l[1],l[0])).join('')}</div></li>`).join('');
+
+/* ---------- Simo, ailleurs ---------- */
+$('#ailleurs-liste').innerHTML = C.simo.ailleurs.map(p=>`<li><span><a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(p.nom)}</a><small>${esc(p.quartier)}</small></span></li>`).join('');
+
+/* ---------- carte ---------- */
+function carteSVG(j){
+  const pts = j.etapes.filter(s=>s.ll).map(s=>({n:s.n,lat:s.ll[0],lon:s.ll[1],q:s.q,opt:s.opt}));
+  const extra = (j.repere||[]).map(r=>({lat:r.ll[0],lon:r.ll[1],lab:r.lab,q:r.q}));
+  const all = pts.concat(extra);
+  let la0=Math.min(...all.map(p=>p.lat)), la1=Math.max(...all.map(p=>p.lat));
+  let lo0=Math.min(...all.map(p=>p.lon)), lo1=Math.max(...all.map(p=>p.lon));
+  const k = Math.cos((la0+la1)/2*Math.PI/180);
+  let sx=(lo1-lo0)*k, sy=(la1-la0);
+  const MIN=0.0065; if(sx<MIN){const c=(lo0+lo1)/2;lo0=c-MIN/2/k;lo1=c+MIN/2/k;sx=MIN}
+  if(sy<MIN){const c=(la0+la1)/2;la0=c-MIN/2;la1=c+MIN/2;sy=MIN}
+  const W=360, PAD=34;
+  let H=Math.round((W-2*PAD)*sy/sx+2*PAD); H=Math.max(250,Math.min(520,H));
+  const s=Math.min((W-2*PAD)/sx,(H-2*PAD)/sy);
+  const cx=(lo0+lo1)/2, cy=(la0+la1)/2;
+  const P=(lat,lon)=>[W/2+(lon-cx)*k*s, H/2-(lat-cy)*s];
+  const path=arr=>arr.map((c,i)=>{const p=P(c[0],c[1]);return (i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)}).join(' ');
+  let g='';
+  g+=`<rect width="${W}" height="${H}" fill="#fbf6ea"/>`;
+  for(const pk of C.fond.parcs){ g+=`<path d="${path(pk.c)}Z" fill="#cfdcb8" stroke="#a9bf8c" stroke-width="1"/>`; }
+  const riv=Math.max(7,Math.min(26,0.0019*s));
+  g+=`<path d="${path(C.fond.tamise)}" fill="none" stroke="#a9c8dc" stroke-width="${riv.toFixed(1)}" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const lab=[];
+  // parcours
+  const route=pts.map(p=>P(p.lat,p.lon));
+  g+=`<path d="${route.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' ')}" fill="none" stroke="#c8322b" stroke-width="2" stroke-dasharray="5 5" stroke-linecap="round" opacity=".8"/>`;
+  // écartement des pastilles qui se chevauchent
+  const R=13, D=29;
+  const m=pts.map(p=>{const q=P(p.lat,p.lon);return {x:q[0],y:q[1],x0:q[0],y0:q[1],p}});
+  const ex=extra.map(p=>{const q=P(p.lat,p.lon);return {x:q[0],y:q[1],x0:q[0],y0:q[1],p,fixe:true}});
+  const tous=m.concat(ex);
+  for(let it=0;it<200;it++){
+    let bouge=false;
+    for(let a=0;a<tous.length;a++)for(let b=a+1;b<tous.length;b++){
+      const A=tous[a],B=tous[b]; let dx=B.x-A.x, dy=B.y-A.y; let d=Math.hypot(dx,dy);
+      if(d<D){ if(d<0.01){dx=Math.cos(a+b);dy=Math.sin(a+b);d=1}
+        const push=(D-d)/2, ux=dx/d, uy=dy/d;
+        if(!A.fixe){A.x-=ux*push;A.y-=uy*push} else {B.x+=ux*push;B.y+=uy*push}
+        if(!B.fixe){B.x+=ux*push;B.y+=uy*push} else {A.x-=ux*push;A.y-=uy*push}
+        bouge=true; }
+    }
+    for(const t of tous){ t.x=Math.max(R+3,Math.min(W-R-3,t.x)); t.y=Math.max(R+3,Math.min(H-R-3,t.y)); }
+    if(!bouge) break;
+  }
+  const libre=(x,y,txt)=>{const hw=txt.length*3.1+4, hh=8; if(x-hw<2||x+hw>W-2||y-hh-4<2||y+hh>H-2) return false;
+    return !tous.some(t=>{const dx=Math.max(Math.abs(t.x-x)-hw,0), dy=Math.max(Math.abs(t.y-(y-4))-hh,0); return Math.hypot(dx,dy)<R+3;});};
+  for(const pk of C.fond.parcs){ const p=P(pk.lab[0],pk.lab[1]); if(libre(p[0],p[1],pk.nom)) g+=`<text x="${p[0].toFixed(1)}" y="${p[1].toFixed(1)}" text-anchor="middle" font-size="11" fill="#5d7444" font-style="italic">${esc(pk.nom)}</text>`; }
+  for(const t of C.fond.tamiseLab){ const p=P(t[0],t[1]); if(libre(p[0],p[1],'Tamise')){ g+=`<text x="${p[0].toFixed(1)}" y="${p[1].toFixed(1)}" text-anchor="middle" font-size="11" fill="#3f6f8f" font-style="italic">Tamise</text>`; break; } }
+  for(const t of ex){
+    g+=`<a href="${esc(maps(t.p.q))}" target="_blank" rel="noopener" aria-label="${esc(t.p.lab)}"><circle cx="${t.x.toFixed(1)}" cy="${t.y.toFixed(1)}" r="22" fill="transparent"/><rect x="${(t.x-11).toFixed(1)}" y="${(t.y-11).toFixed(1)}" width="22" height="22" rx="5" fill="#2b2622"/><text x="${t.x.toFixed(1)}" y="${(t.y+4.5).toFixed(1)}" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">P</text></a>`;
+  }
+  for(const t of m){
+    if(Math.hypot(t.x-t.x0,t.y-t.y0)>4) g+=`<line x1="${t.x0.toFixed(1)}" y1="${t.y0.toFixed(1)}" x2="${t.x.toFixed(1)}" y2="${t.y.toFixed(1)}" stroke="#2b2622" stroke-width="1.2"/><circle cx="${t.x0.toFixed(1)}" cy="${t.y0.toFixed(1)}" r="3" fill="#2b2622"/>`;
+  }
+  for(const t of m){
+    const o=t.p.opt;
+    g+=`<a href="${esc(maps(t.p.q))}" target="_blank" rel="noopener" aria-label="Étape ${t.p.n} dans Google Maps"><circle cx="${t.x.toFixed(1)}" cy="${t.y.toFixed(1)}" r="22" fill="transparent"/><circle cx="${t.x.toFixed(1)}" cy="${t.y.toFixed(1)}" r="${R}" fill="${o?'#fff':'#c8322b'}" stroke="${o?'#c8322b':'#fff'}" stroke-width="${o?2.5:2}" ${o?'stroke-dasharray="4 3"':''}/><text x="${t.x.toFixed(1)}" y="${(t.y+4.6).toFixed(1)}" text-anchor="middle" font-size="${t.p.n>9?12:13.5}" font-weight="800" fill="${o?'#c8322b':'#fff'}">${t.p.n}</text></a>`;
+  }
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Carte du jour">${g}</svg>`;
+}
+
+function itineraire(j){
+  const st=j.dir.map(n=>j.etapes.find(s=>s.n===n)).filter(Boolean);
+  return 'https://www.google.com/maps/dir/'+st.map(s=>encodeURIComponent(s.q).replace(/%20/g,'+')).join('/')+'/';
+}
+
+/* ---------- jour ---------- */
+function rendreJour(j){
+  let h=`<section class="jour"><h2 class="manus">${esc(j.titre)}</h2><p class="sous">${esc(j.sous)}</p>`;
+  if(j.intro.length) h+=`<div class="intro">${j.intro.map(p=>`<p>${esc(p)}</p>`).join('')}</div>`;
+  h+=`<div class="actions">${ext(itineraire(j),'Itinéraire du jour','plein')}${ext(RENTRER,'Rentrer à Pimlico')}</div>`;
+  h+=`<div class="box" style="padding-top:8px"><h3 class="manus" style="margin-top:4px">Programme</h3><ol class="etapes">`;
+  j.etapes.forEach((s,i)=>{
+    const tags=(s.opt?'<span class="tag opt">option</span>':'')+(s.res?`<span class="tag appel">${esc(s.res)}</span>`:'')+(s.conf?'<span class="tag conf">à confirmer</span>':'');
+    const liens=[ext(maps(s.q),'Maps')].concat(s.liens.map(l=>ext(l[1],l[0]))).concat(s.tel?[telBtn(s.tel)]:[]).join('');
+    h+=`<li class="etape${s.opt?' opt':''}"><div class="pastille">${s.n}</div><div><div>${s.h?`<span class="heure">${esc(s.h)}</span>`:''}<span class="titre">${esc(s.t)}</span>${tags}</div>${s.d?`<p class="desc">${esc(s.d)}</p>`:''}<div class="liens">${liens}</div></div></li>`;
+    if(s.nxt && i<j.etapes.length-1) h+=`<li class="trajet">↓ ${esc(s.nxt)}</li>`;
+  });
+  h+=`</ol></div>`;
+  h+=`<div class="carte">${carteSVG(j)}<p>Touchez un numéro pour ouvrir le lieu dans Google Maps.${j.repere&&j.repere.length?' P = station Pimlico.':''}</p></div>`;
+  if(j.soir.length) h+=`<div class="box soir"><h3 class="manus">Ce soir</h3><ul class="plain">${j.soir.map(x=>`<li><span class="t">${esc(x.t)}</span>${x.etat?` <span class="tag ${x.etat==='réservé'?'ok':'appel'}">${esc(x.etat)}</span>`:''}${x.d?`<div style="font-size:14px">${esc(x.d)}</div>`:''}${x.n?`<div class="actions" style="margin-top:5px">${(()=>{const s=j.etapes.find(e=>e.n===x.n);return [ext(maps(s.q),'Maps')].concat(s.liens.filter(l=>!l[1].includes('google.com/maps')).map(l=>ext(l[1],l[0]))).concat(s.tel?[telBtn(s.tel)]:[]).join('')})()}</div>`:''}</li>`).join('')}</ul></div>`;
+  if(j.notes.length) h+=`<div class="box notes"><h3 class="manus">À savoir</h3>${j.notes.map(n=>`<p>${esc(n)}</p>`).join('')}</div>`;
+  const pres=C.simo.jours[j.id]||[];
+  h+=`<div class="box simo"><h3 class="manus">Près d'ici, recommandé par Simo</h3>`;
+  h+= pres.length ? `<ul class="plain">${pres.map(p=>`<li><span><a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(p.nom)}</a><small>${esc(p.quartier)}</small></span><span class="dist">${p.m<1000?p.m+' m':'1 km'} de <span class="mini">${p.n}</span></span></li>`).join('')}</ul>` : `<p style="margin:0;font-size:14px">Aucune adresse de sa liste à moins d'1 km du parcours.</p>`;
+  h+=`</div></section>`;
+  return h;
+}
+
+/* ---------- portefeuille ---------- */
+function rendrePortefeuille(){
+  const P=C.portefeuille;
+  let h=`<section class="jour"><h2 class="manus">Portefeuille du voyage</h2><p class="sous">Réservations et billets · six personnes</p>`;
+  h+=`<div class="box wallet"><ul class="plain">${P.billets.map(b=>`<li><div class="t">${esc(b.t)} <span class="tag ${b.cls}">${esc(b.etat)}</span></div><div class="m">${esc(b.quand)} · ${esc(b.d)}</div><div class="liens">${b.liens.map(l=>l[1].startsWith('tel:')?`<a class="btn rouge" href="${esc(l[1])}">${esc(l[0])}</a>`:ext(l[1],l[0])).join('')}</div></li>`).join('')}</ul></div>`;
+  h+=`<div class="box conv"><h3 class="manus">Livres → dirhams</h3>
+    <label for="taux">Taux du jour : 1 £ = … MAD (à saisir, gardé sur ce téléphone)</label>
+    <input id="taux" inputmode="decimal" placeholder="taux à saisir" autocomplete="off">
+    <label for="montant">Montant en livres</label>
+    <input id="montant" inputmode="decimal" placeholder="£" autocomplete="off">
+    <div class="res" id="resultat">—</div>
+    <table id="tableconv"></table></div>`;
+  h+=`<div class="box"><h3 class="manus">À ne pas oublier</h3><ul style="margin:0;padding-left:20px">${P.oublier.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></section>`;
+  return h;
+}
+function brancherConv(){
+  const t=$('#taux'), m=$('#montant'), r=$('#resultat'), tb=$('#tableconv');
+  try{ t.value=localStorage.getItem('carnet-taux-mad')||''; }catch(e){}
+  const num=v=>parseFloat(String(v).replace(',','.').replace(/\s/g,''));
+  const f=x=>x.toLocaleString('fr-FR',{maximumFractionDigits:0});
+  function maj(){
+    const k=num(t.value), a=num(m.value);
+    try{ localStorage.setItem('carnet-taux-mad',t.value); }catch(e){}
+    r.textContent = (k>0&&a>=0) ? f(a*k)+' MAD' : '—';
+    tb.innerHTML = k>0 ? [5,10,20,50,100].map(x=>`<tr><td>${x} £</td><td>${f(x*k)} MAD</td></tr>`).join('') : '';
+  }
+  t.addEventListener('input',maj); m.addEventListener('input',maj); maj();
+}
+
+/* ---------- affichage ---------- */
+function montrer(id,scroll){
+  if(!onglets.some(o=>o.id===id)) id=onglets[0].id;
+  for(const b of tabs.children) b.setAttribute('aria-selected', b.dataset.id===id ? 'true':'false');
+  const c=$('#contenu');
+  if(id==='portefeuille'){ c.innerHTML=rendrePortefeuille(); brancherConv(); }
+  else c.innerHTML=rendreJour(C.jours.find(j=>j.id===id));
+  if(location.hash!=='#'+id) history.replaceState(null,'','#'+id);
+  if(scroll) window.scrollTo({top:tabs.offsetTop,behavior:'auto'});
+}
+function jourInitial(){
+  const h=location.hash.slice(1); if(onglets.some(o=>o.id===h)) return h;
+  let auj; try{ auj=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London'}).format(new Date()); }catch(e){ auj=new Date().toISOString().slice(0,10); }
+  const j=C.jours.find(j=>j.date===auj); return j?j.id:C.jours[0].id;
+}
+montrer(jourInitial(),false);
+})();
+</script>
+</body>
+</html>
