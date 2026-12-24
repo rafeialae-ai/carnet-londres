@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f4ecdb">
+<title>Carnet · Édimbourg 27 → 29 déc.</title>
+<script>
+/* ==== DONNÉES DU CARNET : une correction = une ligne ici ==== */
+/* ll : position approximative sur la carte ; dir : ordre de l'itinéraire du jour ("L" = logement) ; horsLien : étapes absentes du lien Google Maps, limité à 10 points */
+/* lieux : noms ouverts dans Google Maps (« Edinburgh » est ajouté tout seul) */
+const CARNET = {
+  "jours": [
+    {"id": "d27", "date": "2026-12-27", "onglet": "Dim 27", "titre": "Dimanche 27 décembre", "sous": "New Town, street food, jazz",
+     "intro": ["Arrivée vers midi. Tout se fait à pied.", "Nuit vers 15:40."],
+     "etapes": [
+      {"n": 1, "h": "12:00", "t": "Dépôt des bagages au logement", "d": "George IV Bridge, Old Town.", "lieux": ["George IV Bridge"], "ll": [55.9478, -3.1916], "liens": [], "opt": false, "conf": null, "nxt": "25 min à pied ou taxi court", "res": null},
+      {"n": 2, "h": "12:45–14:00", "t": "Stockbridge Market", "d": "Déjeuner street food. Marché du dimanche, 10:00–16:00. Ouverture du 27 vue sur trois sites d'annonces, non confirmée sur la page du marché.", "lieux": ["Stockbridge Market"], "ll": [55.9577, -3.2093], "liens": [], "opt": false, "conf": true, "nxt": "à pied", "res": null},
+      {"n": 3, "h": "14:00–14:45", "t": "Dean Village", "d": "Le long de la Water of Leith.", "lieux": ["Dean Village"], "ll": [55.9523, -3.2184], "liens": [], "opt": false, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 4, "h": "14:45–16:00", "t": "New Town et Calton Hill", "d": "Retour par la New Town géorgienne jusqu'à Calton Hill, pour le coucher du soleil (vers 15:40).", "lieux": ["Calton Hill"], "ll": [55.9553, -3.1826], "liens": [], "opt": false, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 5, "h": "16:00–16:50", "t": "Marché de Noël", "d": "East Princes Street Gardens. Ouvert 10:00–22:00.", "lieux": ["East Princes Street Gardens"], "ll": [55.9520, -3.1949], "liens": [["Site", "https://edwinterfest.com/edinburgh-christmas/your-visit"]], "opt": false, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 6, "h": "16:50–18:30", "t": "The Guildford Arms", "d": "West Register Street. Pub victorien à deux pas du marché. Bar ouvert du dimanche au jeudi 11:00–minuit, cuisine 12:00–21:00 (site du pub ; horaires des fêtes non vérifiés). Puis 10 min à pied jusqu'au dîner.", "lieux": ["The Guildford Arms, West Register Street"], "ll": [55.9537, -3.1905], "liens": [["Site", "https://guildfordarms.com/visit"]], "opt": false, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 7, "h": "18:45", "t": "Dîner au Whiski Bar", "d": "119 High Street (Royal Mile). Cuisine écossaise servie toute la journée, plus de 300 whiskies, musique écossaise en direct gratuite tous les soirs. Ouvert samedi et dimanche 09:00–01:00 (site du bar ; horaires des fêtes non vérifiés). À 5 min du Jazz Bar.", "lieux": ["Whiski Bar, 119 High Street"], "ll": [55.9503, -3.1870], "liens": [["Réserver", "https://www.whiskibar.co.uk/booknow/"]], "opt": false, "conf": null, "nxt": "à pied, 5 min", "res": "à réserver"},
+      {"n": 8, "h": "20:00–22:00", "t": "The Jazz Bar", "d": "Chambers Street, à 3 min du logement. Gin Mill Genies, swing jazz. Billets en ligne.", "lieux": ["The Jazz Bar"], "ll": [55.9478, -3.1880], "liens": [["Billets", "https://www.thejazzbar.co.uk/tickets/"]], "opt": false, "conf": null, "nxt": "à pied", "res": "à réserver"},
+      {"n": 9, "h": "22:15", "t": "The Last Drop", "d": "74-78 Grassmarket, à 5 min à pied du logement. Pub du Grassmarket à la réputation hantée. Horaires du 27 non vérifiés.", "lieux": ["The Last Drop, Grassmarket"], "ll": [55.9474, -3.1957], "liens": [], "opt": false, "conf": true, "nxt": null, "res": null}
+     ],
+     "soir": [
+      {"t": "Whiski Bar, 18:45", "d": "dîner, 119 High Street ; musique écossaise en direct", "etat": "à réserver", "n": 7},
+      {"t": "The Jazz Bar, 20:00", "d": "Gin Mill Genies, swing jazz", "etat": "à réserver", "n": 8},
+      {"t": "The Last Drop, 22:15", "d": "pub à la réputation hantée, Grassmarket", "etat": "à confirmer", "n": 9}
+     ],
+     "pluie": "À la place du tour de l'après-midi : National Museum of Scotland, à 3 min du logement, gratuit, 10:00–17:00.",
+     "dir": [1, 2, 3, 4, 5, 6, 7, 8, 9]},
+    {"id": "d28", "date": "2026-12-28", "onglet": "Lun 28", "titre": "Lundi 28 décembre", "sous": "Old Town, la colline, folk",
+     "intro": ["Tout se fait à pied.", "Lever du soleil vers 08:45, nuit vers 15:40."],
+     "etapes": [
+      {"n": 1, "h": "09:30–11:30", "t": "Edinburgh Castle", "d": "À l'ouverture ; compter 2 h, on peut prolonger jusqu'à midi. Ouvert 09:30–17:00, dernière entrée 16:00. Billets pris.", "lieux": ["Edinburgh Castle"], "ll": [55.9486, -3.1999], "liens": [["Site", "https://www.edinburghcastle.scot/plan-your-visit/tickets/"]], "opt": false, "conf": null, "nxt": "à pied", "res": "réservé"},
+      {"n": 2, "h": "12:00", "t": "The Ensign Ewart", "d": "Lawnmarket (Royal Mile). Pub et bar à whisky au pied du château. Ouvre à midi (dimanche au jeudi 12:00–minuit, site du pub ; horaires des fêtes non vérifiés). Un verre ou le déjeuner, puis la boucle Old Town reprend.", "lieux": ["The Ensign Ewart, Lawnmarket"], "ll": [55.9490, -3.1960], "liens": [["Site", "https://www.ensignewartpub.co.uk/"]], "opt": false, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 3, "h": "Jusqu'à 13:15", "t": "Royal Mile et St Giles'", "d": "Début du tour de l'Old Town, jusqu'à Greyfriars Kirkyard ; déjeuner en route.", "lieux": ["St Giles' Cathedral", "Royal Mile"], "ll": [55.9495, -3.1909], "liens": [], "opt": false, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 4, "h": "", "t": "Victoria Street", "d": "Idée : Oink, Victoria Street (sandwich de porc rôti), non vérifié.", "lieux": ["Victoria Street", "Oink Victoria Street"], "ll": [55.9487, -3.1935], "liens": [], "opt": false, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 5, "h": "", "t": "Grassmarket", "d": "", "lieux": ["Grassmarket"], "ll": [55.9475, -3.1960], "liens": [], "opt": false, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 6, "h": "", "t": "Greyfriars Kirkyard", "d": "", "lieux": ["Greyfriars Kirkyard"], "ll": [55.9468, -3.1925], "liens": [], "opt": false, "conf": null, "nxt": "à pied, descente vers Holyrood", "res": null},
+      {"n": 7, "h": "13:15–15:45", "t": "Holyrood", "d": "Au bas d'Arthur's Seat.", "lieux": ["Holyrood"], "ll": [55.9527, -3.1723], "liens": [], "opt": false, "conf": null, "nxt": "à pied, montée", "res": null},
+      {"n": 8, "h": "", "t": "Arthur's Seat", "d": "En haut pour le coucher du soleil. Environ 2 h aller-retour, boueux et venteux.", "lieux": ["Arthur's Seat"], "ll": [55.9441, -3.1618], "liens": [], "opt": false, "conf": null, "nxt": "ou bien, variante courte", "res": null},
+      {"n": 9, "h": "", "t": "Salisbury Crags", "d": "Variante courte, 45 min.", "lieux": ["Salisbury Crags"], "ll": [55.9462, -3.1713], "liens": [], "opt": true, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 10, "optCarte": true, "h": "16:30–19:15", "t": "Temps libre", "d": "Boutiques, ou National Museum of Scotland (gratuit, jusqu'à 17:00, à 3 min du logement). Départ vers 19:25 pour The Ivy, environ 15 min à pied.", "lieux": ["National Museum of Scotland"], "ll": [55.9470, -3.1906], "liens": [["Site du musée", "https://www.nms.ac.uk/national-museum-of-scotland"]], "opt": false, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 11, "h": "19:45", "t": "Dîner à The Ivy on the Square", "d": "St Andrew Square, New Town. Table réservée pour 19:45. À environ 15 min à pied du logement.", "lieux": ["The Ivy on the Square, St Andrew Square"], "ll": [55.9542, -3.1932], "liens": [], "opt": false, "conf": null, "nxt": "à pied", "res": "réservé"},
+      {"n": 12, "h": "21:00–23:00", "t": "Session folk au Sandy Bell's", "d": "Forrest Road, à 3 min du logement. Arrivée vers 21:45 après le dîner, la session est déjà lancée ; places assises non garanties. Le pub ne publie pas d'horaires fixes ; 21:00 vient d'un site d'annonces folk.", "lieux": ["Sandy Bell's"], "ll": [55.9461, -3.1912], "liens": [["Site", "https://sandybells.com/music-sessions/"]], "opt": false, "conf": true, "nxt": "ou bien, en variante", "res": null},
+      {"n": 13, "h": "19:00–23:00", "t": "Variante jazz : The Jazz Bar", "d": "Big band de 17 musiciens. Après le dîner, vers 21:30, à la place de la session folk.", "lieux": ["The Jazz Bar"], "liens": [["Billets", "https://www.thejazzbar.co.uk/tickets/"]], "opt": true, "conf": null, "nxt": null, "res": null}
+     ],
+     "soir": [
+      {"t": "The Ivy on the Square, 19:45", "d": "dîner, St Andrew Square", "etat": "réservé", "n": 11},
+      {"t": "Sandy Bell's, 21:00", "d": "session folk ; arrivée vers 21:45 après le dîner", "etat": "", "n": 12},
+      {"t": "The Jazz Bar, 19:00", "d": "variante : big band de 17 musiciens", "etat": "", "n": 13}
+     ],
+     "pluie": "À la place d'Arthur's Seat : National Museum of Scotland, à 3 min du logement, gratuit, 10:00–17:00.",
+     "dir": ["L", 1, 2, 3, 4, 5, 6, 7, 8, 11, 12], "horsLien": [4], "repere": [{"lab": "Logement, George IV Bridge", "q": "George IV Bridge", "ll": [55.9478, -3.1916]}]},
+    {"id": "d29", "date": "2026-12-29", "onglet": "Mar 29", "titre": "Mardi 29 décembre", "sous": "Départ",
+     "intro": ["Départ le matin.", "Lever du soleil vers 08:45."],
+     "etapes": [
+      {"n": 1, "h": "Vers 08:45", "t": "Café et vue depuis le Vennel", "d": "Si l'heure de départ le permet : dernière vue sur le château, au lever du soleil. À 5 min du logement.", "lieux": ["The Vennel"], "ll": [55.9467, -3.1978], "liens": [], "opt": true, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 2, "h": "", "t": "Petit déjeuner écossais complet", "d": "", "lieux": [], "liens": [], "opt": false, "conf": null, "nxt": "puis", "res": null},
+      {"n": 3, "h": "", "t": "Départ pour Londres", "d": "", "lieux": [], "liens": [], "opt": false, "conf": null, "nxt": null, "res": null}
+     ],
+     "soir": [], "pluie": "",
+     "dir": ["L", 1], "repere": [{"lab": "Logement, George IV Bridge", "q": "George IV Bridge", "ll": [55.9478, -3.1916]}]}
+  ],
+  "aReserver": [
+    {"t": "Edinburgh Castle", "quand": "Lun 28 déc. · 09:30", "d": "billets pris", "etat": "réservé", "liens": []},
+    {"t": "The Jazz Bar", "quand": "Dim 27 déc. · 20:00", "d": "Gin Mill Genies, swing jazz", "liens": [["Billets", "https://www.thejazzbar.co.uk/tickets/"]]},
+    {"t": "Whiski Bar", "quand": "Dim 27 déc. · 18:45", "d": "dîner, 119 High Street", "liens": [["Réserver", "https://www.whiskibar.co.uk/booknow/"]]},
+    {"t": "The Ivy on the Square", "quand": "Lun 28 déc. · 19:45", "d": "dîner, St Andrew Square", "etat": "réservé", "liens": []}
+  ],
+  "local": [
+    {"nom": "Oink", "d": "Victoria Street · sandwich de porc rôti", "lieu": "Oink Victoria Street"},
+    {"nom": "The Bow Bar", "d": "Victoria Street · pub à l'ancienne, sans musique ni écran", "lieu": "The Bow Bar"},
+    {"nom": "Café Royal", "d": "près du marché de Noël · bar à huîtres victorien", "lieu": "Cafe Royal"},
+    {"nom": "Sheep Heid Inn", "d": "Duddingston, derrière Arthur's Seat · donné pour le plus vieux pub de la ville", "lieu": "Sheep Heid Inn"},
+    {"nom": "Un « chippy supper »", "d": "avec « salt and sauce »", "lieu": null}
+  ]
+};
+</script>
+<style>
+:root{--papier:#f4ecdb;--papier2:#fbf6ea;--encre:#2b2622;--doux:#6f655b;--rouge:#c8322b;--vert:#cfdcb8;--eau:#a9c8dc;--ligne:#d9ccb2}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--papier);color:var(--encre);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+body{background-image:repeating-linear-gradient(0deg,transparent 0 27px,rgba(150,120,80,.07) 27px 28px)}
+.main{max-width:560px;margin:0 auto;padding:0 14px 40px}
+.main{padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right))}
+.manus{font-family:"Bradley Hand","Segoe Print","Noteworthy","Chalkboard SE","Comic Sans MS","Comic Neue",cursive;font-weight:700}
+header{padding:18px 2px 6px}
+header h1{margin:0;font-size:30px;line-height:1.1;letter-spacing:.3px}
+header p{margin:4px 0 0;color:var(--doux);font-size:14px}
+.tabs{position:sticky;top:0;z-index:5;background:var(--papier);display:grid;grid-template-columns:repeat(3,1fr) 1.55fr;gap:4px;padding:8px 0;border-bottom:2px dashed var(--ligne)}
+.tabs button{appearance:none;border:1.5px solid var(--encre);background:var(--papier2);color:var(--encre);border-radius:10px;min-height:44px;padding:2px 0;font-size:13px;line-height:1.1;font-weight:600;cursor:pointer}
+.tabs button span{display:block;font-size:11px;font-weight:500;color:var(--doux)}
+.tabs button[aria-selected=true]{background:var(--rouge);border-color:var(--rouge);color:#fff}
+.tabs button[aria-selected=true] span{color:#ffe9e5}
+.box{background:var(--papier2);border:1.5px solid var(--ligne);border-radius:14px;padding:12px 14px;margin:14px 0}
+.box h2,.box h3{margin:0 0 8px;font-size:21px}
+details.box summary{cursor:pointer;font-size:19px;min-height:30px;list-style:none}
+details.box summary::-webkit-details-marker{display:none}
+details.box summary::after{content:" ▾";color:var(--doux);font-size:14px}
+.areserver li{margin:6px 0}
+ul.plain{list-style:none;margin:0;padding:0}
+.jour h2{margin:16px 0 0;font-size:28px;line-height:1.1}
+.jour .sous{margin:2px 0 8px;color:var(--doux);font-size:15px}
+.intro p{margin:4px 0;font-size:15px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:6px 12px;border-radius:20px;border:1.5px solid var(--encre);background:#fff;color:var(--encre);text-decoration:none;font-size:14px;font-weight:600;line-height:1.15}
+a.btn.plein{background:var(--encre);color:#fff}
+a.btn.rouge{background:var(--rouge);border-color:var(--rouge);color:#fff}
+.etapes{list-style:none;margin:6px 0 0;padding:0}
+.etape{display:grid;grid-template-columns:44px 1fr;gap:10px;padding:10px 0 4px}
+.pastille{width:40px;height:40px;border-radius:50%;background:var(--rouge);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;box-shadow:0 1px 0 rgba(0,0,0,.25)}
+.etape.opt .pastille{background:#fff;color:var(--rouge);border:2.5px dashed var(--rouge)}
+.etape .heure{font-weight:700;color:var(--rouge);font-size:14px;margin-right:4px}
+.etape .titre{font-weight:700;font-size:17px}
+.etape .desc{margin:2px 0 0;font-size:14.5px;color:#3e3731}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;border-radius:8px;padding:1px 7px;margin-left:4px;vertical-align:2px;white-space:nowrap}
+.tag.conf{background:#fde7b0;color:#6b4a00}
+.tag.opt{background:#e6e0d4;color:#4a4238}
+.tag.ok{background:#d6ecd0;color:#1d5a1a}
+.tag.appel{background:#fbd5d1;color:#8a1d16}
+.etape .liens{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
+.etape .liens a.btn{min-height:36px;font-size:13px;padding:4px 11px}
+.trajet{margin:0 0 0 20px;padding:4px 0 4px 32px;border-left:2px dotted var(--rouge);font-size:13.5px;color:var(--doux)}
+.carte{margin:16px 0 6px;background:var(--papier2);border:1.5px solid var(--ligne);border-radius:14px;overflow:hidden}
+.carte svg{display:block;width:100%;height:auto;touch-action:manipulation}
+.carte p{margin:0;padding:6px 12px 9px;font-size:12.5px;color:var(--doux)}
+.soir li{margin:8px 0}
+.soir .t{font-weight:700}
+.notes p{margin:4px 0;font-size:14px}
+.local li{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--ligne)}
+.local li:last-child{border-bottom:0}
+.local a{color:var(--encre);font-weight:600;text-decoration:underline;text-decoration-color:var(--rouge);text-underline-offset:3px}
+.local small{display:block;color:var(--doux);font-weight:400;font-size:12.5px}
+.wallet li{padding:10px 0;border-bottom:1px dashed var(--ligne)}
+.wallet li:last-child{border-bottom:0}
+.wallet .t{font-weight:700;font-size:16px}
+.wallet .m{font-size:13.5px;color:var(--doux);margin:2px 0 6px}
+.wallet .liens{display:flex;flex-wrap:wrap;gap:6px}
+.conv label{display:block;font-size:13.5px;color:var(--doux);margin:8px 0 3px}
+.conv input{width:100%;font-size:18px;min-height:44px;padding:6px 10px;border:1.5px solid var(--encre);border-radius:10px;background:#fff}
+.conv .res{font-size:22px;font-weight:800;margin:10px 0 4px}
+.conv table{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+.conv td{padding:4px 2px;border-bottom:1px dashed var(--ligne)}
+.conv td:last-child{text-align:right;font-weight:600}
+footer{margin-top:24px;color:var(--doux);font-size:12px;text-align:center}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="main">
+<header>
+  <h1 class="manus">Édimbourg · 27 → 29 déc.</h1>
+  <p>Carnet de voyage · logement : George IV Bridge, Old Town</p>
+</header>
+
+<nav class="tabs" role="tablist" id="tabs"></nav>
+
+<details class="box areserver" id="areserver" open>
+  <summary class="manus">À réserver</summary>
+  <ul class="plain" id="areserver-liste"></ul>
+</details>
+
+<main id="contenu"></main>
+
+<section class="box local" id="ailleurs">
+  <h3 class="manus">Expériences locales à glisser</h3>
+  <p style="margin:0 0 6px;font-size:13.5px;color:var(--doux)">De mémoire, non vérifiées.</p>
+  <ul class="plain" id="ailleurs-liste"></ul>
+</section>
+
+<footer>Carnet privé · heures indicatives · « à confirmer » = non vérifié</footer>
+</div>
+
+<script>
+(function(){
+const C = CARNET;
+const $ = (s,el=document)=>el.querySelector(s);
+const esc = s => String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const maps = q => 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q).replace(/%20/g,'+')+'+Edinburgh';
+const boutonsLieux = l => l.map(q=>ext(maps(q),l.length>1?q:'Maps'));
+const ext = (href,label,cls) => `<a class="btn ${cls||''}" href="${esc(href)}" target="_blank" rel="noopener">${esc(label)}</a>`;
+const RENTRER = maps('George IV Bridge');
+
+/* ---------- onglets ---------- */
+const onglets = C.jours.map(j=>({id:j.id,lab:j.onglet}));
+onglets.push({id:'portefeuille',lab:'Portefeuille billets'});
+const tabs = $('#tabs');
+tabs.innerHTML = onglets.map(o=>{
+  const p=o.lab.split(' ');
+  return `<button role="tab" data-id="${o.id}" aria-selected="false">${esc(p[0])}<span>${esc(p.slice(1).join(' '))}</span></button>`;
+}).join('');
+tabs.addEventListener('click',e=>{const b=e.target.closest('button'); if(b) montrer(b.dataset.id,true);});
+
+/* ---------- à réserver ---------- */
+$('#areserver-liste').innerHTML = C.aReserver.map(a=>`<li><b>${esc(a.t)}</b> — ${esc(a.quand)} ; ${esc(a.d)}${a.etat?` <span class="tag ok">${esc(a.etat)}</span>`:''}${a.liens.length?`<div class="actions" style="margin:5px 0 0">${a.liens.map(l=>ext(l[1],l[0])).join('')}</div>`:''}</li>`).join('');
+
+/* ---------- expériences locales ---------- */
+$('#ailleurs-liste').innerHTML = C.local.map(p=>`<li><span>${p.lieu?`<a href="${esc(maps(p.lieu))}" target="_blank" rel="noopener">${esc(p.nom)}</a>`:`<b>${esc(p.nom)}</b>`}<small>${esc(p.d)}</small></span><span class="tag conf">non vérifié</span></li>`).join('');
+
+/* ---------- carte ---------- */
+function carteSVG(j){
+  const pts = j.etapes.filter(s=>s.ll).map(s=>({n:s.n,lat:s.ll[0],lon:s.ll[1],q:s.lieux[0],opt:s.opt||s.optCarte}));
+  const extra = (j.repere||[]).map(r=>({lat:r.ll[0],lon:r.ll[1],lab:r.lab,q:r.q}));
+  const all = pts.concat(extra);
+  let la0=Math.min(...all.map(p=>p.lat)), la1=Math.max(...all.map(p=>p.lat));
+  let lo0=Math.min(...all.map(p=>p.lon)), lo1=Math.max(...all.map(p=>p.lon));
+  const k = Math.cos((la0+la1)/2*Math.PI/180);
+  let sx=(lo1-lo0)*k, sy=(la1-la0);
+  const MIN=0.0065; if(sx<MIN){const c=(lo0+lo1)/2;lo0=c-MIN/2/k;lo1=c+MIN/2/k;sx=MIN}
+  if(sy<MIN){const c=(la0+la1)/2;la0=c-MIN/2;la1=c+MIN/2;sy=MIN}
+  const W=360, PAD=34;
+  let H=Math.round((W-2*PAD)*sy/sx+2*PAD); H=Math.max(250,Math.min(520,H));
+  const s=Math.min((W-2*PAD)/sx,(H-2*PAD)/sy);
+  const cx=(lo0+lo1)/2, cy=(la0+la1)/2;
+  const P=(lat,lon)=>[W/2+(lon-cx)*k*s, H/2-(lat-cy)*s];
+  const path=arr=>arr.map((c,i)=>{const p=P(c[0],c[1]);return (i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)}).join(' ');
+  let g='';
+  g+=`<rect width="${W}" height="${H}" fill="#fbf6ea"/>`;
+  // parcours
+  const route=j.dir.map(n=>n==='L'?extra[0]:pts.find(p=>p.n===n)).map(p=>P(p.lat,p.lon));
+  g+=`<path d="${route.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' ')}" fill="none" stroke="#c8322b" stroke-width="2" stroke-dasharray="5 5" stroke-linecap="round" opacity=".8"/>`;
+  // écartement des pastilles qui se chevauchent
+  const R=13, D=29;
+  const m=pts.map(p=>{const q=P(p.lat,p.lon);return {x:q[0],y:q[1],x0:q[0],y0:q[1],p}});
+  const ex=extra.map(p=>{const q=P(p.lat,p.lon);return {x:q[0],y:q[1],x0:q[0],y0:q[1],p,fixe:true}});
+  const tous=m.concat(ex);
+  for(let it=0;it<200;it++){
+    let bouge=false;
+    for(let a=0;a<tous.length;a++)for(let b=a+1;b<tous.length;b++){
+      const A=tous[a],B=tous[b]; let dx=B.x-A.x, dy=B.y-A.y; let d=Math.hypot(dx,dy);
+      if(d<D){ if(d<0.01){dx=Math.cos(a+b);dy=Math.sin(a+b);d=1}
+        const push=(D-d)/2, ux=dx/d, uy=dy/d;
+        if(!A.fixe){A.x-=ux*push;A.y-=uy*push} else {B.x+=ux*push;B.y+=uy*push}
+        if(!B.fixe){B.x+=ux*push;B.y+=uy*push} else {A.x-=ux*push;A.y-=uy*push}
+        bouge=true; }
+    }
+    for(const t of tous){ t.x=Math.max(R+3,Math.min(W-R-3,t.x)); t.y=Math.max(R+3,Math.min(H-R-3,t.y)); }
+    if(!bouge) break;
+  }
+  for(const t of ex){
+    g+=`<a href="${esc(maps(t.p.q))}" target="_blank" rel="noopener" aria-label="${esc(t.p.lab)}"><circle cx="${t.x.toFixed(1)}" cy="${t.y.toFixed(1)}" r="22" fill="transparent"/><rect x="${(t.x-11).toFixed(1)}" y="${(t.y-11).toFixed(1)}" width="22" height="22" rx="5" fill="#2b2622"/><text x="${t.x.toFixed(1)}" y="${(t.y+4.5).toFixed(1)}" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">L</text></a>`;
+  }
+  for(const t of m){
+    if(Math.hypot(t.x-t.x0,t.y-t.y0)>4) g+=`<line x1="${t.x0.toFixed(1)}" y1="${t.y0.toFixed(1)}" x2="${t.x.toFixed(1)}" y2="${t.y.toFixed(1)}" stroke="#2b2622" stroke-width="1.2"/><circle cx="${t.x0.toFixed(1)}" cy="${t.y0.toFixed(1)}" r="3" fill="#2b2622"/>`;
+  }
+  for(const t of m){
+    const o=t.p.opt;
+    g+=`<a href="${esc(maps(t.p.q))}" target="_blank" rel="noopener" aria-label="Étape ${t.p.n} dans Google Maps"><circle cx="${t.x.toFixed(1)}" cy="${t.y.toFixed(1)}" r="22" fill="transparent"/><circle cx="${t.x.toFixed(1)}" cy="${t.y.toFixed(1)}" r="${R}" fill="${o?'#fff':'#c8322b'}" stroke="${o?'#c8322b':'#fff'}" stroke-width="${o?2.5:2}" ${o?'stroke-dasharray="4 3"':''}/><text x="${t.x.toFixed(1)}" y="${(t.y+4.6).toFixed(1)}" text-anchor="middle" font-size="${t.p.n>9?12:13.5}" font-weight="800" fill="${o?'#c8322b':'#fff'}">${t.p.n}</text></a>`;
+  }
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Carte du jour">${g}</svg>`;
+}
+
+function itineraire(j){
+  const st=j.dir.filter(n=>!(j.horsLien||[]).includes(n)).map(n=>n==='L'?j.repere[0].q:j.etapes.find(s=>s.n===n).lieux[0]);
+  return 'https://www.google.com/maps/dir/'+st.map(q=>encodeURIComponent(q+', Edinburgh').replace(/%20/g,'+')).join('/')+'/data=!4m2!4m1!3e2'; // 3e2 = à pied
+}
+
+/* ---------- jour ---------- */
+function rendreJour(j){
+  let h=`<section class="jour"><h2 class="manus">${esc(j.titre)}</h2><p class="sous">${esc(j.sous)}</p>`;
+  if(j.intro.length) h+=`<div class="intro">${j.intro.map(p=>`<p>${esc(p)}</p>`).join('')}</div>`;
+  h+=`<div class="actions">${ext(itineraire(j),'Itinéraire du jour','plein')}${ext(RENTRER,'Rentrer au logement')}</div>`;
+  h+=`<div class="box" style="padding-top:8px"><h3 class="manus" style="margin-top:4px">Programme</h3><ol class="etapes">`;
+  j.etapes.forEach((s,i)=>{
+    const tags=(s.opt?'<span class="tag opt">option</span>':'')+(s.res?`<span class="tag ${s.res==='réservé'?'ok':'appel'}">${esc(s.res)}</span>`:'')+(s.conf?'<span class="tag conf">à confirmer</span>':'');
+    const liens=boutonsLieux(s.lieux).concat(s.liens.map(l=>ext(l[1],l[0]))).join('');
+    h+=`<li class="etape${s.opt?' opt':''}"><div class="pastille">${s.n}</div><div><div>${s.h?`<span class="heure">${esc(s.h)}</span>`:''}<span class="titre">${esc(s.t)}</span>${tags}</div>${s.d?`<p class="desc">${esc(s.d)}</p>`:''}${liens?`<div class="liens">${liens}</div>`:''}</div></li>`;
+    if(s.nxt && i<j.etapes.length-1) h+=`<li class="trajet">↓ ${esc(s.nxt)}</li>`;
+  });
+  h+=`</ol></div>`;
+  h+=`<div class="carte">${carteSVG(j)}<p>Touchez un numéro pour ouvrir le lieu dans Google Maps.${j.repere&&j.repere.length?' L = Logement, George IV Bridge.':''} Positions approximatives.</p></div>`;
+  if(j.soir.length) h+=`<div class="box soir"><h3 class="manus">Ce soir</h3><ul class="plain">${j.soir.map(x=>`<li><span class="t">${esc(x.t)}</span>${x.etat?` <span class="tag ${x.etat==='réservé'?'ok':x.etat==='à confirmer'?'conf':'appel'}">${esc(x.etat)}</span>`:''}${x.d?`<div style="font-size:14px">${esc(x.d)}</div>`:''}${x.n?`<div class="actions" style="margin-top:5px">${(()=>{const s=j.etapes.find(e=>e.n===x.n);return boutonsLieux(s.lieux).concat(s.liens.map(l=>ext(l[1],l[0]))).join('')})()}</div>`:''}</li>`).join('')}</ul></div>`;
+  if(j.pluie) h+=`<div class="box notes"><h3 class="manus">S'il pleut</h3><p>${esc(j.pluie)}</p><div class="actions">${ext(maps('National Museum of Scotland'),'Maps')}${ext('https://www.nms.ac.uk/national-museum-of-scotland','Site du musée')}</div></div>`;
+  h+=`</section>`;
+  return h;
+}
+
+/* ---------- portefeuille ---------- */
+function rendrePortefeuille(){
+  let h=`<section class="jour"><h2 class="manus">Portefeuille du voyage</h2><p class="sous">Réservations et billets</p>`;
+  h+=`<div class="box wallet"><ul class="plain">${C.aReserver.map(b=>`<li><div class="t">${esc(b.t)} <span class="tag ${b.etat==='réservé'?'ok':'appel'}">${esc(b.etat||'à réserver')}</span></div><div class="m">${esc(b.quand)} · ${esc(b.d)}</div>${b.liens.length?`<div class="liens">${b.liens.map(l=>ext(l[1],l[0])).join('')}</div>`:''}</li>`).join('')}</ul></div>`;
+  h+=`<div class="box conv"><h3 class="manus">Livres → dirhams</h3>
+    <label for="taux">Taux du jour : 1 £ = … MAD (à saisir, gardé sur ce téléphone)</label>
+    <input id="taux" inputmode="decimal" placeholder="taux à saisir" autocomplete="off">
+    <label for="montant">Montant en livres</label>
+    <input id="montant" inputmode="decimal" placeholder="£" autocomplete="off">
+    <div class="res" id="resultat">—</div>
+    <table id="tableconv"></table></div>`;
+  h+=`</section>`;
+  return h;
+}
+function brancherConv(){
+  const t=$('#taux'), m=$('#montant'), r=$('#resultat'), tb=$('#tableconv');
+  try{ t.value=localStorage.getItem('carnet-taux-mad')||''; }catch(e){}
+  const num=v=>parseFloat(String(v).replace(',','.').replace(/\s/g,''));
+  const f=x=>x.toLocaleString('fr-FR',{maximumFractionDigits:0});
+  function maj(){
+    const k=num(t.value), a=num(m.value);
+    try{ localStorage.setItem('carnet-taux-mad',t.value); }catch(e){}
+    r.textContent = (k>0&&a>=0) ? f(a*k)+' MAD' : '—';
+    tb.innerHTML = k>0 ? [5,10,20,50,100].map(x=>`<tr><td>${x} £</td><td>${f(x*k)} MAD</td></tr>`).join('') : '';
+  }
+  t.addEventListener('input',maj); m.addEventListener('input',maj); maj();
+}
+
+/* ---------- affichage ---------- */
+function montrer(id,scroll){
+  if(!onglets.some(o=>o.id===id)) id=onglets[0].id;
+  for(const b of tabs.children) b.setAttribute('aria-selected', b.dataset.id===id ? 'true':'false');
+  const c=$('#contenu');
+  if(id==='portefeuille'){ c.innerHTML=rendrePortefeuille(); brancherConv(); }
+  else c.innerHTML=rendreJour(C.jours.find(j=>j.id===id));
+  if(location.hash!=='#'+id) history.replaceState(null,'','#'+id);
+  if(scroll) window.scrollTo({top:tabs.offsetTop,behavior:'auto'});
+}
+function jourInitial(){
+  const h=location.hash.slice(1); if(onglets.some(o=>o.id===h)) return h;
+  let auj; try{ auj=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London'}).format(new Date()); }catch(e){ auj=new Date().toISOString().slice(0,10); }
+  const j=C.jours.find(j=>j.date===auj); return j?j.id:C.jours[0].id;
+}
+montrer(jourInitial(),false);
+})();
+</script>
+</body>
+</html>
