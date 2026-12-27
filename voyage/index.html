@@ -81,6 +81,19 @@ function preparer(c){
   st.textContent='header,.tabs,footer{display:none!important}html,body{background:transparent!important;background-image:none!important}.main{max-width:none!important;padding:0!important}';
   d.head.appendChild(st);
   d.querySelectorAll('a[href]').forEach(a=>{ if(!a.target) a.target='_top'; });
+  // pop-up « Histoire » : le cadre fait toute la hauteur du carnet, on cale donc la feuille sur le bas de l'écran
+  const dlg=d.querySelector('dialog#feuille');
+  if(dlg){
+    const caler=()=>{
+      if(!dlg.open) return;
+      const r=c.f.getBoundingClientRect();
+      dlg.style.bottom=Math.max(0,Math.round(r.bottom-window.innerHeight))+'px';
+      dlg.style.maxHeight=Math.round(window.innerHeight*.8)+'px';
+    };
+    new MutationObserver(()=>{ document.documentElement.style.overflow=dlg.open?'hidden':''; caler(); }).observe(dlg,{attributes:true,attributeFilter:['open']});
+    window.addEventListener('scroll',caler,{passive:true});
+    window.addEventListener('resize',caler);
+  }
   c.pret=true;
   if('ResizeObserver' in window) new ResizeObserver(()=>ajuster(c)).observe(d.documentElement);
   appliquer();
