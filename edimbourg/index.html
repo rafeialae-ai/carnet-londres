@@ -13,22 +13,21 @@
 const CARNET = {
   "jours": [
     {"id": "d27", "date": "2026-12-27", "onglet": "Dim 27", "titre": "Dimanche 27 décembre", "sous": "New Town, street food, jazz",
-     "intro": ["Train de 12:01 à Larbert, arrivée à Waverley à 12:41. Taxi du logement à Dean Village, puis tout se fait à pied.", "Nuit vers 15:40."],
+     "intro": ["Arrivée vers midi. Tout se fait à pied.", "Nuit vers 15:40."],
      "etapes": [
-      {"n": 1, "h": "12:50", "t": "Dépôt des bagages au logement", "d": "George IV Bridge, Old Town.", "lieux": ["George IV Bridge"], "ll": [55.9478, -3.1916], "liens": [], "opt": false, "conf": null, "nxt": "taxi, 10 min environ", "res": null},
-      {"n": 2, "h": "13:15–13:40", "t": "Dean Village", "d": "Le long de la Water of Leith. Départ du logement après 13:15 : sauter cette étape et aller directement à Stockbridge.", "lieux": ["Dean Village"], "ll": [55.9523, -3.2184], "liens": [], "opt": false, "conf": null, "nxt": "à pied, le long de la Water of Leith", "res": null},
-      {"n": 3, "h": "13:50–14:35", "t": "Stockbridge Market", "d": "Déjeuner street food. Marché du dimanche, 10:00–16:00. Ouverture du 27 vue sur trois sites d'annonces, non confirmée sur la page du marché.", "lieux": ["Stockbridge Market"], "ll": [55.9577, -3.2093], "liens": [], "opt": false, "conf": true, "nxt": "à pied", "res": null},
-      {"n": 4, "h": "15:15–16:00", "t": "New Town et Calton Hill", "d": "Par la New Town géorgienne jusqu'à Calton Hill, pour le coucher du soleil (vers 15:40).", "lieux": ["Calton Hill"], "ll": [55.9553, -3.1826], "liens": [], "opt": false, "conf": null, "nxt": "à pied", "res": null},
-      {"n": 5, "h": "16:15–17:25", "t": "The Guildford Arms", "d": "West Register Street. Pub victorien à deux pas de St James Quarter. Bar ouvert du dimanche au jeudi 11:00–minuit, cuisine 12:00–21:00 (site du pub ; horaires des fêtes non vérifiés). Puis 3 min à pied jusqu'au dîner.", "lieux": ["The Guildford Arms, West Register Street"], "ll": [55.9537, -3.1905], "liens": [["Site", "https://guildfordarms.com/visit"]], "opt": false, "conf": null, "nxt": "à pied", "res": null},
-      {"n": 6, "h": "17:30–18:30", "t": "Dîner à Pho Edinburgh", "d": "St James Quarter, 4e étage (St James Crescent). Cuisine vietnamienne, soupes pho. Ouvert du dimanche au jeudi 12:00–21:00 (site du restaurant ; horaires des fêtes non vérifiés).", "lieux": ["Pho, St James Quarter"], "ll": [55.9547, -3.1887], "liens": [["Site", "https://www.phocafe.co.uk/locations/edinburgh/"]], "opt": false, "conf": null, "nxt": "à pied", "res": null},
-      {"n": 7, "h": "18:40–19:35", "t": "Marché de Noël", "d": "East Princes Street Gardens, illuminé le soir, sur le chemin de l'Old Town. Ouvert 10:00–22:00.", "lieux": ["East Princes Street Gardens"], "ll": [55.952, -3.1949], "liens": [["Site", "https://edwinterfest.com/edinburgh-christmas/your-visit"]], "opt": false, "conf": null, "nxt": "à pied, 15 min", "res": null},
-      {"n": 8, "h": "20:00–22:00", "t": "The Jazz Bar", "d": "Chambers Street, à 3 min du logement. Gin Mill Genies, swing jazz. Billets en ligne.", "lieux": ["The Jazz Bar"], "ll": [55.9478, -3.188], "liens": [["Billets", "https://www.thejazzbar.co.uk/tickets/"]], "opt": false, "conf": null, "nxt": "à pied", "res": "réservé"},
-      {"n": 9, "h": "22:15", "t": "The Last Drop", "d": "74-78 Grassmarket, à 5 min à pied du logement. Pub du Grassmarket à la réputation hantée. Horaires du 27 non vérifiés.", "lieux": ["The Last Drop, Grassmarket"], "ll": [55.9474, -3.1957], "liens": [], "opt": false, "conf": true, "nxt": null, "res": null}
+      {"n": 1, "h": "12:00", "t": "Dépôt des bagages au logement", "d": "George IV Bridge, Old Town.", "lieux": ["George IV Bridge"], "ll": [55.9478, -3.1916], "liens": [], "opt": false, "conf": null, "nxt": "25 min à pied ou taxi court", "res": null},
+      {"n": 2, "h": "12:45–14:00", "t": "Stockbridge Market", "d": "Déjeuner street food. Marché du dimanche, 10:00–16:00. Ouverture du 27 vue sur trois sites d'annonces, non confirmée sur la page du marché.", "histoire": "Ce marché du dimanche est récent, mais le quartier avait déjà le sien vers 1825, où l'on vendait de la viande et d'autres denrées. Il a fermé en 1906 ; son arche d'entrée tient toujours, sur St Stephen Place.", "lieux": ["Stockbridge Market"], "ll": [55.9577, -3.2093], "liens": [], "opt": false, "conf": true, "nxt": "à pied", "res": null},
+      {"n": 3, "h": "14:00–14:45", "t": "Dean Village", "d": "Le long de la Water of Leith.", "histoire": "Village de meuniers pendant des siècles : au XVIIe, la corporation des boulangers y comptait onze moulins. Well Court, l'ensemble de grès rouge, est un logement ouvrier des années 1880, commandé par John Ritchie Findlay, propriétaire du Scotsman.", "lieux": ["Dean Village"], "ll": [55.9523, -3.2184], "liens": [], "opt": false, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 4, "h": "14:45–16:00", "t": "New Town et Calton Hill", "d": "Retour par la New Town géorgienne jusqu'à Calton Hill, pour le coucher du soleil (vers 15:40).", "histoire": "La New Town suit le plan de James Craig, adopté en 1767. Sur Calton Hill, le National Monument, inspiré du Parthénon, honore les morts des guerres napoléoniennes : commencé en 1826, arrêté en 1829 faute d'argent, il en reste douze colonnes.", "lieux": ["Calton Hill"], "ll": [55.9553, -3.1826], "liens": [], "opt": false, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 5, "h": "16:00–16:50", "t": "Marché de Noël", "d": "East Princes Street Gardens. Ouvert 10:00–22:00.", "histoire": "Ces jardins occupent le lit du Nor Loch, un lac artificiel devenu l'égout de la vieille ville. Il fut asséché par étapes à partir du XVIIIe siècle, au moment où naissait la New Town ; les jardins datent des années 1820.", "lieux": ["East Princes Street Gardens"], "ll": [55.9520, -3.1949], "liens": [["Site", "https://edwinterfest.com/edinburgh-christmas/your-visit"]], "opt": false, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 6, "h": "16:50–18:30", "t": "The Guildford Arms", "d": "West Register Street. Pub victorien à deux pas du marché. Bar ouvert du dimanche au jeudi 11:00–minuit, cuisine 12:00–21:00 (site du pub ; horaires des fêtes non vérifiés). Puis 10 min à pied jusqu'au dîner.", "histoire": "L'immeuble, bâti vers 1800, a été refait en 1895-1896 par l'architecte Robert Macfarlane Cameron. Levez les yeux : le plafond ouvragé est la gloire du pub, protégé au titre des bâtiments historiques.", "lieux": ["The Guildford Arms, West Register Street"], "ll": [55.9537, -3.1905], "liens": [["Site", "https://guildfordarms.com/visit"]], "opt": false, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 7, "h": "18:45", "t": "Dîner au Whiski Bar", "d": "119 High Street (Royal Mile). Cuisine écossaise servie toute la journée, plus de 300 whiskies, musique écossaise en direct gratuite tous les soirs. Ouvert samedi et dimanche 09:00–01:00 (site du bar ; horaires des fêtes non vérifiés). À 5 min du Jazz Bar.", "histoire": "L'immeuble du 109-119 High Street date de 1902, œuvre de l'architecte Alexander Macnaughtan. Les archives du patrimoine lui connaissent un autre nom, The Allan Ramsay Tavern, celui d'un poète écossais du XVIIIe siècle.", "lieux": ["Whiski Bar, 119 High Street"], "ll": [55.9503, -3.1870], "liens": [["Réserver", "https://www.whiskibar.co.uk/booknow/"]], "opt": false, "conf": null, "nxt": "à pied, 5 min", "res": "à réserver"},
+      {"n": 8, "h": "20:00–22:00", "t": "The Jazz Bar", "d": "Chambers Street, à 3 min du logement. Gin Mill Genies, swing jazz. Billets en ligne.", "histoire": "Le batteur Bill Kyle l'a ouvert en juillet 2005. Son premier club, le Bridge Jazz Bar, avait brûlé dans le grand incendie de l'Old Town en décembre 2002, sept mois après son ouverture.", "lieux": ["The Jazz Bar"], "ll": [55.9478, -3.1880], "liens": [["Billets", "https://www.thejazzbar.co.uk/tickets/"]], "opt": false, "conf": null, "nxt": "à pied", "res": "à réserver"},
+      {"n": 9, "h": "22:15", "t": "The Last Drop", "d": "74-78 Grassmarket, à 5 min à pied du logement. Pub du Grassmarket à la réputation hantée. Horaires du 27 non vérifiés.", "histoire": "Le nom joue sur la dernière goutte et la dernière chute, celle des pendus du Grassmarket. Le dernier exécuté sur la place fut James Andrews, le 4 février 1784. La légende prête au pub le fantôme d'une fillette.", "lieux": ["The Last Drop, Grassmarket"], "ll": [55.9474, -3.1957], "liens": [], "opt": false, "conf": true, "nxt": null, "res": null}
      ],
      "soir": [
-      {"t": "Pho Edinburgh, 17:30", "d": "dîner vietnamien, St James Quarter, 4e étage", "etat": "", "n": 6},
-      {"t": "Marché de Noël, 18:40", "d": "East Princes Street Gardens", "etat": "", "n": 7},
-      {"t": "The Jazz Bar, 20:00", "d": "Gin Mill Genies, swing jazz", "etat": "réservé", "n": 8},
+      {"t": "Whiski Bar, 18:45", "d": "dîner, 119 High Street ; musique écossaise en direct", "etat": "à réserver", "n": 7},
+      {"t": "The Jazz Bar, 20:00", "d": "Gin Mill Genies, swing jazz", "etat": "à réserver", "n": 8},
       {"t": "The Last Drop, 22:15", "d": "pub à la réputation hantée, Grassmarket", "etat": "à confirmer", "n": 9}
      ],
      "pluie": "À la place du tour de l'après-midi : National Museum of Scotland, à 3 min du logement, gratuit, 10:00–17:00.",
@@ -36,19 +35,19 @@ const CARNET = {
     {"id": "d28", "date": "2026-12-28", "onglet": "Lun 28", "titre": "Lundi 28 décembre", "sous": "Old Town, la colline, folk",
      "intro": ["Tout se fait à pied.", "Lever du soleil vers 08:45, nuit vers 15:40."],
      "etapes": [
-      {"n": 1, "h": "09:30–11:30", "t": "Edinburgh Castle", "d": "À l'ouverture ; compter 2 h, on peut prolonger jusqu'à midi. Ouvert 09:30–17:00, dernière entrée 16:00. Billets pris.", "lieux": ["Edinburgh Castle"], "ll": [55.9486, -3.1999], "liens": [["Site", "https://www.edinburghcastle.scot/plan-your-visit/tickets/"]], "opt": false, "conf": null, "nxt": "à pied", "res": "réservé"},
-      {"n": 2, "h": "12:00", "t": "The Ensign Ewart", "d": "Lawnmarket (Royal Mile). Pub et bar à whisky au pied du château. Ouvre à midi (dimanche au jeudi 12:00–minuit, site du pub ; horaires des fêtes non vérifiés). Un verre ou le déjeuner, puis la boucle Old Town reprend.", "lieux": ["The Ensign Ewart, Lawnmarket"], "ll": [55.949, -3.196], "liens": [["Site", "https://www.ensignewartpub.co.uk/"]], "opt": false, "conf": null, "nxt": "à pied", "res": null},
-      {"n": 3, "h": "", "t": "Victoria Street", "d": "Idée : Oink, Victoria Street (sandwich de porc rôti), non vérifié.", "lieux": ["Victoria Street", "Oink Victoria Street"], "ll": [55.9487, -3.1935], "liens": [], "opt": false, "conf": null, "nxt": "à pied", "res": null},
-      {"n": 4, "h": "", "t": "Grassmarket : The White Hart Inn", "d": "34 Grassmarket. Halte possible pour un déjeuner léger, dans ce pub qui se présente comme le plus ancien d'Édimbourg (1516). Ouvert le lundi 11:00–minuit (site du pub ; horaires des fêtes non vérifiés).", "lieux": ["The White Hart Inn, Grassmarket"], "ll": [55.9475, -3.196], "liens": [["Site", "https://www.belhaven.co.uk/pubs/edinburgh/white-hart"]], "opt": false, "conf": null, "nxt": "à pied", "res": null},
-      {"n": 5, "h": "", "t": "Greyfriars Kirkyard", "d": "", "lieux": ["Greyfriars Kirkyard"], "ll": [55.9468, -3.1925], "liens": [], "opt": false, "conf": null, "nxt": "à pied", "res": null},
-      {"n": 6, "h": "Jusqu'à 13:15", "t": "Royal Mile et St Giles'", "d": "Fin du tour de l'Old Town, puis tout le Royal Mile en descendant. Déjeuner en route.", "lieux": ["St Giles' Cathedral", "Royal Mile"], "ll": [55.9495, -3.1909], "liens": [], "opt": false, "conf": null, "nxt": "à pied, descente du Royal Mile vers Holyrood", "res": null},
-      {"n": 7, "h": "13:15–14:00", "t": "Holyrood", "d": "Au bas d'Arthur's Seat.", "lieux": ["Holyrood"], "ll": [55.9527, -3.1723], "liens": [], "opt": false, "conf": null, "nxt": "à pied, montée", "res": null},
-      {"n": 8, "h": "Sommet vers 15:00", "t": "Arthur's Seat", "d": "Redescendre à 15:20 au plus tard : nuit vers 15:40. Environ 2 h aller-retour, boueux et venteux. Lampe du téléphone chargée.", "lieux": ["Arthur's Seat"], "ll": [55.9441, -3.1618], "liens": [], "opt": false, "conf": null, "nxt": "ou bien, variante courte", "res": null},
-      {"n": 9, "h": "", "t": "Salisbury Crags", "d": "Variante courte, 45 min.", "lieux": ["Salisbury Crags"], "ll": [55.9462, -3.1713], "liens": [], "opt": true, "conf": null, "nxt": "à pied", "res": null},
-      {"n": 10, "optCarte": true, "h": "17:00–19:15", "t": "Temps libre", "d": "Boutiques ou pause au logement. Le National Museum of Scotland (gratuit) ferme à 17:00 : possible seulement sans Arthur's Seat. Départ vers 19:25 pour The Ivy, environ 15 min à pied.", "lieux": ["National Museum of Scotland"], "ll": [55.947, -3.1906], "liens": [["Site du musée", "https://www.nms.ac.uk/national-museum-of-scotland"]], "opt": false, "conf": null, "nxt": "à pied", "res": null},
-      {"n": 11, "h": "19:45", "t": "Dîner à The Ivy on the Square", "d": "St Andrew Square, New Town. Table réservée pour 19:45. À environ 15 min à pied du logement.", "lieux": ["The Ivy on the Square, St Andrew Square"], "ll": [55.9542, -3.1932], "liens": [], "opt": false, "conf": null, "nxt": "à pied", "res": "réservé"},
-      {"n": 12, "h": "21:00–23:00", "t": "Session folk au Sandy Bell's", "d": "Forrest Road, à 3 min du logement. Arrivée vers 21:45 après le dîner, la session est déjà lancée ; places assises non garanties. Le pub ne publie pas d'horaires fixes ; 21:00 vient d'un site d'annonces folk.", "lieux": ["Sandy Bell's"], "ll": [55.9461, -3.1912], "liens": [["Site", "https://sandybells.com/music-sessions/"]], "opt": false, "conf": true, "nxt": "ou bien, en variante", "res": null},
-      {"n": 13, "h": "19:00–23:00", "t": "Variante jazz : The Jazz Bar", "d": "Big band de 17 musiciens. Après le dîner, vers 21:30, à la place de la session folk.", "lieux": ["The Jazz Bar"], "liens": [["Billets", "https://www.thejazzbar.co.uk/tickets/"]], "opt": true, "conf": null, "nxt": null, "res": null}
+      {"n": 1, "h": "09:30–11:30", "t": "Edinburgh Castle", "d": "À l'ouverture ; compter 2 h, on peut prolonger jusqu'à midi. Ouvert 09:30–17:00, dernière entrée 16:00. Billets pris.", "histoire": "La chapelle St Margaret, bâtie vers 1130 sous David Ier, est le plus vieil édifice de la ville. En 1314, Thomas Randolph reprit le château aux Anglais en escaladant le rocher de nuit avec une trentaine d'hommes.", "lieux": ["Edinburgh Castle"], "ll": [55.9486, -3.1999], "liens": [["Site", "https://www.edinburghcastle.scot/plan-your-visit/tickets/"]], "opt": false, "conf": null, "nxt": "à pied", "res": "réservé"},
+      {"n": 2, "h": "12:00", "t": "The Ensign Ewart", "d": "Lawnmarket (Royal Mile). Pub et bar à whisky au pied du château. Ouvre à midi (dimanche au jeudi 12:00–minuit, site du pub ; horaires des fêtes non vérifiés). Un verre ou le déjeuner, puis la boucle Old Town reprend.", "histoire": "Le pub, donné pour remonter à 1680, porte le nom de Charles Ewart, sergent des Scots Greys qui prit l'aigle du 45e régiment français à Waterloo en 1815. Sa tombe est sur l'esplanade du château, l'aigle à l'intérieur.", "lieux": ["The Ensign Ewart, Lawnmarket"], "ll": [55.9490, -3.1960], "liens": [["Site", "https://www.ensignewartpub.co.uk/"]], "opt": false, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 3, "h": "Jusqu'à 13:15", "t": "Royal Mile et St Giles'", "d": "Début du tour de l'Old Town, jusqu'à Greyfriars Kirkyard ; déjeuner en route.", "histoire": "St Giles fait remonter sa fondation à 1124 ; John Knox, chef de la Réforme écossaise, en devint pasteur en 1559. En 1637, un nouveau livre de prières y déclencha une émeute : la tradition veut que Jenny Geddes ait lancé son tabouret au prêcheur.", "lieux": ["St Giles' Cathedral", "Royal Mile"], "ll": [55.9495, -3.1909], "liens": [], "opt": false, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 4, "h": "", "t": "Victoria Street", "d": "Idée : Oink, Victoria Street (sandwich de porc rôti), non vérifié.", "histoire": "Percée entre 1829 et 1834 pour relier le Grassmarket au nouveau George IV Bridge, elle a remplacé le haut du West Bow, une ruelle en lacet très raide. Au-dessus, Victoria Terrace court sur le toit des boutiques.", "lieux": ["Victoria Street", "Oink Victoria Street"], "ll": [55.9487, -3.1935], "liens": [], "opt": false, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 5, "h": "", "t": "Grassmarket", "d": "", "histoire": "Marché dès 1477 par charte de Jacques III ; on y vendit bêtes et chevaux jusqu'en 1911. C'était aussi la place des pendaisons : exécutée en 1724, Maggie Dickson se serait réveillée dans son cercueil, d'où son surnom, « Half-Hangit Maggie ».", "lieux": ["Grassmarket"], "ll": [55.9475, -3.1960], "liens": [], "opt": false, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 6, "h": "", "t": "Greyfriars Kirkyard", "d": "", "histoire": "Le National Covenant, manifeste contre la mainmise de Charles Ier sur l'Église d'Écosse, y fut signé en février 1638. La légende veut que le chien Bobby ait veillé la tombe de son maître, John Gray, pendant quatorze ans, jusqu'en 1872.", "lieux": ["Greyfriars Kirkyard"], "ll": [55.9468, -3.1925], "liens": [], "opt": false, "conf": null, "nxt": "à pied, descente vers Holyrood", "res": null},
+      {"n": 7, "h": "13:15–15:45", "t": "Holyrood", "d": "Au bas d'Arthur's Seat.", "histoire": "L'abbaye, aujourd'hui en ruine, fut fondée par David Ier en 1128 ; le palais a grandi à côté. Le 9 mars 1566, David Rizzio, secrétaire de Marie Stuart, y fut assassiné dans les appartements de la reine.", "lieux": ["Holyrood"], "ll": [55.9527, -3.1723], "liens": [], "opt": false, "conf": null, "nxt": "à pied, montée", "res": null},
+      {"n": 8, "h": "", "t": "Arthur's Seat", "d": "En haut pour le coucher du soleil. Environ 2 h aller-retour, boueux et venteux.", "histoire": "C'est le reste d'un volcan éteint, vieux d'environ 340 millions d'années. En 1836, des garçons y trouvèrent dix-sept cercueils miniatures, jamais expliqués ; les huit qui subsistent sont au National Museum of Scotland.", "lieux": ["Arthur's Seat"], "ll": [55.9441, -3.1618], "liens": [], "opt": false, "conf": null, "nxt": "ou bien, variante courte", "res": null},
+      {"n": 9, "h": "", "t": "Salisbury Crags", "d": "Variante courte, 45 min.", "histoire": "Ici, au XVIIIe siècle, James Hutton, père de la géologie moderne, comprit que cette roche s'était glissée en fusion entre des couches plus anciennes. Le Radical Road, au pied des falaises, aurait été pavé par des tisserands au chômage après 1820.", "lieux": ["Salisbury Crags"], "ll": [55.9462, -3.1713], "liens": [], "opt": true, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 10, "optCarte": true, "h": "16:30–19:15", "t": "Temps libre", "d": "Boutiques, ou National Museum of Scotland (gratuit, jusqu'à 17:00, à 3 min du logement). Départ vers 19:25 pour The Ivy, environ 15 min à pied.", "histoire": "National Museum of Scotland : le prince Albert en posa la première pierre en octobre 1861, l'une de ses dernières sorties publiques avant sa mort. Le bâtiment victorien ouvrit en 1866, l'aile moderne en grès en 1998.", "lieux": ["National Museum of Scotland"], "ll": [55.9470, -3.1906], "liens": [["Site du musée", "https://www.nms.ac.uk/national-museum-of-scotland"]], "opt": false, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 11, "h": "19:45", "t": "Dîner à The Ivy on the Square", "d": "St Andrew Square, New Town. Table réservée pour 19:45. À environ 15 min à pied du logement.", "histoire": "St Andrew Square, commencée en 1772, fut le premier morceau construit de la New Town. Côté est, Dundas House, bâtie pour Sir Lawrence Dundas en 1771-1774, devint ensuite le siège de la Royal Bank of Scotland.", "lieux": ["The Ivy on the Square, St Andrew Square"], "ll": [55.9542, -3.1932], "liens": [], "opt": false, "conf": null, "nxt": "à pied", "res": "réservé"},
+      {"n": 12, "h": "21:00–23:00", "t": "Session folk au Sandy Bell's", "d": "Forrest Road, à 3 min du logement. Arrivée vers 21:45 après le dîner, la session est déjà lancée ; places assises non garanties. Le pub ne publie pas d'horaires fixes ; 21:00 vient d'un site d'annonces folk.", "histoire": "L'ancien Forrest Hill Bar fut un foyer du renouveau folk écossais des années 1950 à 1970. Le collecteur de chansons Hamish Henderson y avait ses habitudes ; son buste est au-dessus du bar.", "lieux": ["Sandy Bell's"], "ll": [55.9461, -3.1912], "liens": [["Site", "https://sandybells.com/music-sessions/"]], "opt": false, "conf": true, "nxt": "ou bien, en variante", "res": null},
+      {"n": 13, "h": "19:00–23:00", "t": "Variante jazz : The Jazz Bar", "d": "Big band de 17 musiciens. Après le dîner, vers 21:30, à la place de la session folk.", "histoire": "Chambers Street porte le nom de William Chambers, éditeur et lord-prévôt d'Édimbourg, dont le plan d'assainissement de 1867 fit percer cette voie à travers les vieux quartiers.", "lieux": ["The Jazz Bar"], "liens": [["Billets", "https://www.thejazzbar.co.uk/tickets/"]], "opt": true, "conf": null, "nxt": null, "res": null}
      ],
      "soir": [
       {"t": "The Ivy on the Square, 19:45", "d": "dîner, St Andrew Square", "etat": "réservé", "n": 11},
@@ -56,11 +55,11 @@ const CARNET = {
       {"t": "The Jazz Bar, 19:00", "d": "variante : big band de 17 musiciens", "etat": "", "n": 13}
      ],
      "pluie": "À la place d'Arthur's Seat : National Museum of Scotland, à 3 min du logement, gratuit, 10:00–17:00.",
-     "dir": ["L", 1, 2, 3, 4, 5, 6, 7, 8, 11, 12], "horsLien": [3], "repere": [{"lab": "Logement, George IV Bridge", "q": "George IV Bridge", "ll": [55.9478, -3.1916]}]},
+     "dir": ["L", 1, 2, 3, 4, 5, 6, 7, 8, 11, 12], "horsLien": [4], "repere": [{"lab": "Logement, George IV Bridge", "q": "George IV Bridge", "ll": [55.9478, -3.1916]}]},
     {"id": "d29", "date": "2026-12-29", "onglet": "Mar 29", "titre": "Mardi 29 décembre", "sous": "Départ",
      "intro": ["Départ le matin.", "Lever du soleil vers 08:45."],
      "etapes": [
-      {"n": 1, "h": "Vers 08:45", "t": "Café et vue depuis le Vennel", "d": "Si l'heure de départ le permet : dernière vue sur le château, au lever du soleil. À 5 min du logement.", "lieux": ["The Vennel"], "ll": [55.9467, -3.1978], "liens": [], "opt": true, "conf": null, "nxt": "à pied", "res": null},
+      {"n": 1, "h": "Vers 08:45", "t": "Café et vue depuis le Vennel", "d": "Si l'heure de départ le permet : dernière vue sur le château, au lever du soleil. À 5 min du logement.", "histoire": "En haut des marches subsiste la seule tour encore debout du Flodden Wall, le rempart élevé après la défaite de Flodden, en 1513, par crainte d'une invasion anglaise.", "lieux": ["The Vennel"], "ll": [55.9467, -3.1978], "liens": [], "opt": true, "conf": null, "nxt": "à pied", "res": null},
       {"n": 2, "h": "", "t": "Petit déjeuner écossais complet", "d": "", "lieux": [], "liens": [], "opt": false, "conf": null, "nxt": "puis", "res": null},
       {"n": 3, "h": "", "t": "Départ pour Londres", "d": "", "lieux": [], "liens": [], "opt": false, "conf": null, "nxt": null, "res": null}
      ],
@@ -69,7 +68,8 @@ const CARNET = {
   ],
   "aReserver": [
     {"t": "Edinburgh Castle", "quand": "Lun 28 déc. · 09:30", "d": "billets pris", "etat": "réservé", "liens": []},
-    {"t": "The Jazz Bar", "quand": "Dim 27 déc. · 20:00", "d": "Gin Mill Genies, swing jazz", "etat": "réservé", "liens": [["Billets", "https://www.thejazzbar.co.uk/tickets/"]]},
+    {"t": "The Jazz Bar", "quand": "Dim 27 déc. · 20:00", "d": "Gin Mill Genies, swing jazz", "liens": [["Billets", "https://www.thejazzbar.co.uk/tickets/"]]},
+    {"t": "Whiski Bar", "quand": "Dim 27 déc. · 18:45", "d": "dîner, 119 High Street", "liens": [["Réserver", "https://www.whiskibar.co.uk/booknow/"]]},
     {"t": "The Ivy on the Square", "quand": "Lun 28 déc. · 19:45", "d": "dîner, St Andrew Square", "etat": "réservé", "liens": []}
   ],
   "local": [
@@ -118,6 +118,21 @@ a.btn.rouge{background:var(--rouge);border-color:var(--rouge);color:#fff}
 .etape .heure{font-weight:700;color:var(--rouge);font-size:14px;margin-right:4px}
 .etape .titre{font-weight:700;font-size:17px}
 .etape .desc{margin:2px 0 0;font-size:14.5px;color:#3e3731}
+.etape[data-histoire],.carte [data-histoire]{cursor:pointer;-webkit-tap-highlight-color:rgba(200,50,43,.12)}
+.etape .voir{appearance:none;display:inline-block;margin:6px 0 0;padding:4px 10px;border:1.5px solid var(--ligne);border-radius:14px;background:#fff;color:var(--rouge);font-family:inherit;font-weight:700;font-size:12.5px;line-height:1.3;cursor:pointer}
+.feuille{position:fixed;inset:auto 0 0 0;width:100%;max-width:560px;max-height:80vh;margin:0 auto;padding:0;border:1.5px solid var(--ligne);border-bottom:0;border-radius:18px 18px 0 0;background:var(--papier2);color:var(--encre);overflow:auto;overscroll-behavior:contain}
+.feuille::backdrop{background:rgba(43,38,34,.45)}
+.feuille[open]{animation:monter .22s ease-out}
+@keyframes monter{from{transform:translateY(100%)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){.feuille[open]{animation:none}}
+.feuille .dedans{padding:14px 18px calc(22px + env(safe-area-inset-bottom))}
+.feuille .haut{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.feuille h3{margin:8px 0 0;font-size:22px;line-height:1.15}
+.feuille .fermer{appearance:none;flex:none;width:44px;height:44px;margin:-4px -8px 0 0;border:0;background:none;color:var(--encre);font-size:28px;line-height:1;cursor:pointer}
+.feuille .lieu{margin:3px 0 0;color:var(--doux);font-size:13.5px}
+.feuille .lab{margin:12px 0 2px;color:var(--rouge);font-weight:700;font-size:13px}
+.feuille .texte{margin:0;font-size:16px}
+html.fige{overflow:hidden}
 .tag{display:inline-block;font-size:11.5px;font-weight:700;border-radius:8px;padding:1px 7px;margin-left:4px;vertical-align:2px;white-space:nowrap}
 .tag.conf{background:#fde7b0;color:#6b4a00}
 .tag.opt{background:#e6e0d4;color:#4a4238}
@@ -173,6 +188,8 @@ footer{margin-top:24px;color:var(--doux);font-size:12px;text-align:center}
   <ul class="plain" id="ailleurs-liste"></ul>
 </section>
 
+<dialog class="feuille" id="feuille" aria-labelledby="feuille-titre"></dialog>
+
 <footer>Carnet privé · heures indicatives · « à confirmer » = non vérifié</footer>
 </div>
 
@@ -204,7 +221,7 @@ $('#ailleurs-liste').innerHTML = C.local.map(p=>`<li><span>${p.lieu?`<a href="${
 
 /* ---------- carte ---------- */
 function carteSVG(j){
-  const pts = j.etapes.filter(s=>s.ll).map(s=>({n:s.n,lat:s.ll[0],lon:s.ll[1],q:s.lieux[0],opt:s.opt||s.optCarte}));
+  const pts = j.etapes.filter(s=>s.ll).map(s=>({n:s.n,lat:s.ll[0],lon:s.ll[1],q:s.lieux[0],opt:s.opt||s.optCarte,t:s.t,histoire:s.histoire}));
   const extra = (j.repere||[]).map(r=>({lat:r.ll[0],lon:r.ll[1],lab:r.lab,q:r.q}));
   const all = pts.concat(extra);
   let la0=Math.min(...all.map(p=>p.lat)), la1=Math.max(...all.map(p=>p.lat));
@@ -242,15 +259,20 @@ function carteSVG(j){
     for(const t of tous){ t.x=Math.max(R+3,Math.min(W-R-3,t.x)); t.y=Math.max(R+3,Math.min(H-R-3,t.y)); }
     if(!bouge) break;
   }
+  // zones de toucher élargies, sous les pastilles : une pastille voisine garde toujours son propre toucher
+  const cible=(p,dedans,cache)=>p.histoire
+    ? `<g data-histoire="${j.id}|${p.n}" ${cache?'aria-hidden="true"':`role="button" tabindex="0" aria-haspopup="dialog" aria-label="Étape ${p.n}, ${esc(p.t)} : histoire"`}>${dedans}</g>`
+    : `<a href="${esc(maps(p.q))}" target="_blank" rel="noopener" ${cache?'aria-hidden="true" tabindex="-1"':`aria-label="Étape ${p.n} dans Google Maps"`}>${dedans}</a>`;
+  for(const t of m) g+=cible(t.p,`<circle cx="${t.x.toFixed(1)}" cy="${t.y.toFixed(1)}" r="24" fill="transparent"/>`,true);
   for(const t of ex){
     g+=`<a href="${esc(maps(t.p.q))}" target="_blank" rel="noopener" aria-label="${esc(t.p.lab)}"><circle cx="${t.x.toFixed(1)}" cy="${t.y.toFixed(1)}" r="22" fill="transparent"/><rect x="${(t.x-11).toFixed(1)}" y="${(t.y-11).toFixed(1)}" width="22" height="22" rx="5" fill="#2b2622"/><text x="${t.x.toFixed(1)}" y="${(t.y+4.5).toFixed(1)}" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">L</text></a>`;
   }
   for(const t of m){
-    if(Math.hypot(t.x-t.x0,t.y-t.y0)>4) g+=`<line x1="${t.x0.toFixed(1)}" y1="${t.y0.toFixed(1)}" x2="${t.x.toFixed(1)}" y2="${t.y.toFixed(1)}" stroke="#2b2622" stroke-width="1.2"/><circle cx="${t.x0.toFixed(1)}" cy="${t.y0.toFixed(1)}" r="3" fill="#2b2622"/>`;
+    if(Math.hypot(t.x-t.x0,t.y-t.y0)>4) g+=`<line x1="${t.x0.toFixed(1)}" y1="${t.y0.toFixed(1)}" x2="${t.x.toFixed(1)}" y2="${t.y.toFixed(1)}" stroke="#2b2622" stroke-width="1.2" pointer-events="none"/><circle cx="${t.x0.toFixed(1)}" cy="${t.y0.toFixed(1)}" r="3" fill="#2b2622" pointer-events="none"/>`;
   }
   for(const t of m){
     const o=t.p.opt;
-    g+=`<a href="${esc(maps(t.p.q))}" target="_blank" rel="noopener" aria-label="Étape ${t.p.n} dans Google Maps"><circle cx="${t.x.toFixed(1)}" cy="${t.y.toFixed(1)}" r="22" fill="transparent"/><circle cx="${t.x.toFixed(1)}" cy="${t.y.toFixed(1)}" r="${R}" fill="${o?'#fff':'#c8322b'}" stroke="${o?'#c8322b':'#fff'}" stroke-width="${o?2.5:2}" ${o?'stroke-dasharray="4 3"':''}/><text x="${t.x.toFixed(1)}" y="${(t.y+4.6).toFixed(1)}" text-anchor="middle" font-size="${t.p.n>9?12:13.5}" font-weight="800" fill="${o?'#c8322b':'#fff'}">${t.p.n}</text></a>`;
+    g+=cible(t.p,`<circle cx="${t.x.toFixed(1)}" cy="${t.y.toFixed(1)}" r="${R}" fill="${o?'#fff':'#c8322b'}" stroke="${o?'#c8322b':'#fff'}" stroke-width="${o?2.5:2}" ${o?'stroke-dasharray="4 3"':''}/><text x="${t.x.toFixed(1)}" y="${(t.y+4.6).toFixed(1)}" text-anchor="middle" font-size="${t.p.n>9?12:13.5}" font-weight="800" fill="${o?'#c8322b':'#fff'}">${t.p.n}</text>`);
   }
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Carte du jour">${g}</svg>`;
 }
@@ -269,11 +291,11 @@ function rendreJour(j){
   j.etapes.forEach((s,i)=>{
     const tags=(s.opt?'<span class="tag opt">option</span>':'')+(s.res?`<span class="tag ${s.res==='réservé'?'ok':'appel'}">${esc(s.res)}</span>`:'')+(s.conf?'<span class="tag conf">à confirmer</span>':'');
     const liens=boutonsLieux(s.lieux).concat(s.liens.map(l=>ext(l[1],l[0]))).join('');
-    h+=`<li class="etape${s.opt?' opt':''}"><div class="pastille">${s.n}</div><div><div>${s.h?`<span class="heure">${esc(s.h)}</span>`:''}<span class="titre">${esc(s.t)}</span>${tags}</div>${s.d?`<p class="desc">${esc(s.d)}</p>`:''}${liens?`<div class="liens">${liens}</div>`:''}</div></li>`;
+    h+=`<li class="etape${s.opt?' opt':''}"${s.histoire?` data-histoire="${j.id}|${s.n}"`:''}><div class="pastille">${s.n}</div><div><div>${s.h?`<span class="heure">${esc(s.h)}</span>`:''}<span class="titre">${esc(s.t)}</span>${tags}</div>${s.d?`<p class="desc">${esc(s.d)}</p>`:''}${s.histoire?`<button type="button" class="voir" aria-haspopup="dialog">Histoire ›</button>`:''}${liens?`<div class="liens">${liens}</div>`:''}</div></li>`;
     if(s.nxt && i<j.etapes.length-1) h+=`<li class="trajet">↓ ${esc(s.nxt)}</li>`;
   });
   h+=`</ol></div>`;
-  h+=`<div class="carte">${carteSVG(j)}<p>Touchez un numéro pour ouvrir le lieu dans Google Maps.${j.repere&&j.repere.length?' L = Logement, George IV Bridge.':''} Positions approximatives.</p></div>`;
+  h+=`<div class="carte">${carteSVG(j)}<p>Touchez un numéro pour lire l'histoire du lieu.${j.repere&&j.repere.length?' L = Logement, George IV Bridge.':''} Positions approximatives.</p></div>`;
   if(j.soir.length) h+=`<div class="box soir"><h3 class="manus">Ce soir</h3><ul class="plain">${j.soir.map(x=>`<li><span class="t">${esc(x.t)}</span>${x.etat?` <span class="tag ${x.etat==='réservé'?'ok':x.etat==='à confirmer'?'conf':'appel'}">${esc(x.etat)}</span>`:''}${x.d?`<div style="font-size:14px">${esc(x.d)}</div>`:''}${x.n?`<div class="actions" style="margin-top:5px">${(()=>{const s=j.etapes.find(e=>e.n===x.n);return boutonsLieux(s.lieux).concat(s.liens.map(l=>ext(l[1],l[0]))).join('')})()}</div>`:''}</li>`).join('')}</ul></div>`;
   if(j.pluie) h+=`<div class="box notes"><h3 class="manus">S'il pleut</h3><p>${esc(j.pluie)}</p><div class="actions">${ext(maps('National Museum of Scotland'),'Maps')}${ext('https://www.nms.ac.uk/national-museum-of-scotland','Site du musée')}</div></div>`;
   h+=`</section>`;
@@ -307,6 +329,28 @@ function brancherConv(){
   }
   t.addEventListener('input',maj); m.addEventListener('input',maj); maj();
 }
+
+/* ---------- histoire (feuille) ---------- */
+const feuille=$('#feuille');
+function ouvrirHistoire(cle){
+  const [id,n]=cle.split('|');
+  const s=C.jours.find(j=>j.id===id).etapes.find(e=>e.n===+n);
+  if(!s||!s.histoire||feuille.open) return;
+  const lieux=s.lieux.filter(q=>q!==s.t).join(' · ');
+  feuille.innerHTML=`<div class="dedans"><div class="haut"><h3 class="manus" id="feuille-titre">${esc(s.t)}</h3><button type="button" class="fermer" aria-label="Fermer">×</button></div>${lieux?`<p class="lieu">${esc(lieux)}</p>`:''}<p class="lab">Histoire</p><p class="texte">${esc(s.histoire)}</p><div class="actions">${boutonsLieux(s.lieux).join('')}</div></div>`;
+  document.documentElement.classList.add('fige');
+  feuille.showModal();
+}
+feuille.addEventListener('click',e=>{ if(e.target===feuille||e.target.closest('.fermer')) feuille.close(); });
+feuille.addEventListener('close',()=>document.documentElement.classList.remove('fige'));
+$('#contenu').addEventListener('click',e=>{
+  if(e.target.closest('a')) return; // les liens gardent leur rôle
+  const c=e.target.closest('[data-histoire]'); if(c) ouvrirHistoire(c.dataset.histoire);
+});
+$('#contenu').addEventListener('keydown',e=>{
+  const c=e.target.closest('g[data-histoire]');
+  if(c&&(e.key==='Enter'||e.key===' ')){ e.preventDefault(); ouvrirHistoire(c.dataset.histoire); }
+});
 
 /* ---------- affichage ---------- */
 function montrer(id,scroll){
